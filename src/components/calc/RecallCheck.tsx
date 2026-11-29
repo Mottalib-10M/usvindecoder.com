@@ -84,7 +84,7 @@ export default function RecallCheck({ year: y0, make: m0, model: d0, modelLabel,
     <div className="rechner not-prose">
       <div className="grid grid-cols-[minmax(0,1fr)] content-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
         <form className="content-start" onSubmit={(e) => e.preventDefault()} aria-label="Recall check by vehicle">
-          <div className="grid grid-cols-2 gap-x-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4">
             <SelectField id={`${idPrefix}-year`} label="Model year" value={year} onChange={(y) => change(y, make)} options={YEARS(firstYear, lastYear).map((y) => ({ value: y, label: y }))} />
             <SelectField id={`${idPrefix}-make`} label="Make" value={make} onChange={(m) => change(year, m)} options={makeOpts} />
           </div>
@@ -105,9 +105,11 @@ export default function RecallCheck({ year: y0, make: m0, model: d0, modelLabel,
           <p className="mt-1 font-serif text-3xl font-bold text-navy-900"><span className={`tabular-nums ${rows.length ? 'text-red-800' : ''}`}>{rows.length}</span> campaign{rows.length === 1 ? '' : 's'}</p>
           <p className="text-sm text-navy-700">{year} {makeOpts.find((m) => m.value === make)?.label ?? make} {shownModel}{parked ? ` · ${parked} with a do-not-drive or park-outside warning` : ''}</p>
           {state === 'done' && rows.length === 0 && /-CLASS$|\bSERIES$/i.test(model) && <p className="mt-2 text-sm text-navy-700">NHTSA files many recalls for this family under the version name (C 300, GLE 350, 330i). Enter the VIN below the form to search every name at once.</p>}
-          <RecallList rows={rows} max={max} />
-          <p className="mt-3 text-xs text-navy-600">A campaign covers every vehicle of the model and year built in the affected window. To see whether one car still has it open, enter its VIN on <a className="text-accent-700 underline" href="https://www.nhtsa.gov/recalls" target="_blank" rel="nofollow noopener noreferrer">nhtsa.gov/recalls</a> or the maker's site.</p>
         </section>
+        <div aria-live="polite" className="lg:col-span-2">
+            <RecallList rows={rows} max={max} large />
+            <p className="mt-3 text-xs text-navy-600">A campaign covers every vehicle of the model and year built in the affected window. To see whether one car still has it open, enter its VIN on <a className="text-accent-700 underline" href="https://www.nhtsa.gov/recalls" target="_blank" rel="nofollow noopener noreferrer">nhtsa.gov/recalls</a> or the maker's site.</p>
+        </div>
       </div>
     </div>
   );

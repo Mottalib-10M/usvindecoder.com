@@ -29,10 +29,11 @@ export function Stars({ n, of = 5 }: { n: number; of?: number }) {
 }
 const longDate = (iso: string) => { const d = new Date(`${iso}T00:00:00Z`); return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
 const nice = (c: string) => c.split(':').map((x) => x.trim().toLowerCase()).filter(Boolean).join(' › ');
-export function RecallList({ rows, max = 8 }: { rows: RecallRow[]; max?: number }) {
+/** `large` : liste posée sous le formulaire et le résumé, sur toute la largeur et en deux colonnes à l'ordinateur (à côté du formulaire, elle laissait jusqu'à 1 500 px de vide sous lui, check-rendu 2026-11-29). */
+export function RecallList({ rows, max = 8, large = false }: { rows: RecallRow[]; max?: number; large?: boolean }) {
   if (!rows.length) return <p className="mt-2 text-sm text-navy-700">No safety recall campaign found under this model name for this year. NHTSA files some versions under another name (the 2022 Silverado 1500 LTD, for one), so confirm with the VIN on <a className="text-accent-700 underline" href="https://www.nhtsa.gov/recalls" target="_blank" rel="nofollow noopener noreferrer">nhtsa.gov/recalls</a>. Service bulletins and warranty extensions are not safety recalls and are not listed.</p>;
   return (
-    <ol className="mt-3 space-y-3">
+    <ol className={large ? 'mt-3 space-y-3 lg:grid lg:grid-cols-2 lg:gap-3 lg:space-y-0 lg:[&>li:last-child:nth-child(odd)]:col-span-2' : 'mt-3 space-y-3'}>
       {rows.slice(0, max).map((r) => (
         <li key={r.id} className="rounded-lg border border-navy-200 p-3 text-sm">
           <p className="flex flex-wrap items-baseline gap-x-2"><span className="font-mono font-semibold text-navy-900">{r.id}</span><span className="text-navy-600">{longDate(r.date)}</span>
@@ -58,7 +59,7 @@ export function RatingTable({ rows }: { rows: Rating[] }) {
   return (
     <div className="mt-2 overflow-x-auto"><table className="journal w-full text-sm">
       <thead><tr><th scope="col" className="text-left">Version</th>{[['Overall', 'All'], ['Front', 'Front'], ['Side', 'Side'], ['Rollover', 'Roll']].map(([l, sh]) => <th key={l} scope="col" className="px-1"><span className="hidden sm:inline">{l}</span><span className="sm:hidden" aria-hidden="true">{sh}</span></th>)}</tr></thead>
-      <tbody className="divide-y divide-navy-100">{rows.map((r) => <tr key={r.id}><td className="min-w-[9rem] py-1.5 pr-2 text-navy-800">{r.desc}{r.rollRisk ? <span className="block text-xs text-navy-600">rollover risk {Math.round(r.rollRisk * 1000) / 10} %</span> : null}</td><td className="text-center">{r.legacy ? <span className="text-navy-500">none before 2011</span> : cell(r.overall)}</td><td className="text-center">{r.legacy ? pair(r.frontDriver, r.frontPassenger, 'Driver', 'Passenger') : cell(r.front)}</td><td className="text-center">{r.legacy ? pair(r.sideDriver, r.sideRear, 'Driver', 'Rear') : cell(r.side)}</td><td className="text-center">{cell(r.rollover)}</td></tr>)}</tbody>
+      <tbody className="divide-y divide-navy-100">{rows.map((r) => <tr key={r.id}><td className="min-w-[9rem] py-1.5 pr-2 text-navy-800">{r.desc}{r.rollRisk ? <span className="block text-xs text-navy-600">rollover risk {Math.round(r.rollRisk * 1000) / 10}%</span> : null}</td><td className="text-center">{r.legacy ? <span className="text-navy-500">none before 2011</span> : cell(r.overall)}</td><td className="text-center">{r.legacy ? pair(r.frontDriver, r.frontPassenger, 'Driver', 'Passenger') : cell(r.front)}</td><td className="text-center">{r.legacy ? pair(r.sideDriver, r.sideRear, 'Driver', 'Rear') : cell(r.side)}</td><td className="text-center">{cell(r.rollover)}</td></tr>)}</tbody>
     </table>
     {legacy && <p className="mt-2 text-xs text-navy-600">Vehicles tested before 2011 were rated test by test, with no overall score: frontal crash for the driver and front passenger, side crash for the driver and rear passenger. NHTSA warns that these stars cannot be compared with ratings from 2011 on.</p>}
     </div>

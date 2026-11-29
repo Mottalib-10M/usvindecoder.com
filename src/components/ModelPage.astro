@@ -34,11 +34,11 @@ const related = [brandId(c.brand), ...siblings, 'recall-check', 'crash-test-rati
 void units; void EPA;
 ---
 <PageLayout title={def.title} description={def.description} lang={lang} jsonLd={jsonLd} faqs={def.faqs} related={related} sources={sourceList(['recallfile', 'ncap', 'epa'])} breadcrumbs={[{ label: label(HUB), href: route(HUB, lang) }, { label: b.name, href: route(brandId(c.brand), lang) }, { label: c.name }]}>
-  <article>
-    <header class="mb-5">
+  <header slot="bandeau" class="mb-5">
       <h1 class="font-serif text-3xl font-bold leading-tight text-navy-900 md:text-[2.5rem]">{def.h1}</h1>
       <p class="mt-2 text-lg text-navy-700">{def.intro}</p>
-    </header>
+  </header>
+  <article>
     <Clamp text={def.resume} id={`clamp-${def.slug}`} class="mb-6" />
     <div data-outil data-chrome><ModelYearTool client:load make={b.rcl[0]} apiModels={c.rcl} name={full} years={infos} initialYear={initialYear} idPrefix={`m-${def.slug}`} /></div>
     <Body html={def.body(helpers())} />

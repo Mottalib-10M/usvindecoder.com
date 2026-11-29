@@ -28,18 +28,18 @@ const modelPages = MODELS.filter((m) => m.brand === def.slug);
 const linkModel = (md: string) => { const m = modelPages.find((x) => CATALOG.models.find((c) => c.slug === x.slug)!.rcl.includes(md)); return m ? `<a href="${route(modelId(m.slug), lang)}">${md}</a>` : md; };
 const years = Object.entries(b.byYear);
 const yearRows = years.map(([y, v]) => [y === '2026' ? '2026 (to date)' : y, n(v.campaigns), units(v.units)]);
-const compRows = b.components.map(([c, k]) => [c, n(k), `${Math.round((k / (b.campaigns10 + b.byYear['2026'].campaigns)) * 100)} %`]);
+const compRows = b.components.map(([c, k]) => [c, n(k), `${Math.round((k / (b.campaigns10 + b.byYear['2026'].campaigns)) * 100)}%`]);
 const modelRows = b.topModels.map(([m, k]) => [linkModel(m), n(k)]);
 const recent = b.recent.map((c) => [`<span class="font-mono whitespace-nowrap">${c.id}</span>`, day(c.date), c.models.slice(0, 2).join('; ') + (c.models.length > 2 || c.more ? ' and more' : ''), c.component, units(c.units)]);
 const related = [HUB, 'recall-check', ...modelPages.map((m) => modelId(m.slug)), 'do-not-drive-recalls', ...def.related].filter((x, i, a) => a.indexOf(x) === i).slice(0, 6).map((r) => ({ href: route(r, lang), name: label(r), description: r.startsWith('model:') ? 'Every campaign by model year' : r === HUB ? 'All 18 brands compared' : 'Free lookup, no account' }));
 const rank = brandRank(def.slug);
 ---
 <PageLayout title={def.title} description={def.description} lang={lang} jsonLd={jsonLd} faqs={def.faqs} related={related} sources={sourceList(['recallfile', 'recalls', 'nhtsarecalls'])} breadcrumbs={[{ label: label(HUB), href: route(HUB, lang) }, { label: cat.name }]}>
-  <article>
-    <header class="mb-5">
+  <header slot="bandeau" class="mb-5">
       <h1 class="font-serif text-3xl font-bold leading-tight text-navy-900 md:text-[2.5rem]">{def.h1}</h1>
       <p class="mt-2 text-lg text-navy-700">{def.intro}</p>
-    </header>
+  </header>
+  <article>
     <Clamp text={def.resume} id={`clamp-${def.slug}`} class="mb-6" />
     <div data-outil data-chrome><RecallCheck client:load year={b.default.year} make={cat.rcl[0]} model={b.default.model} modelLabel={b.default.name} rows={b.default.rows.map(toRow)} lastYear={2027} idPrefix={`b-${def.slug}`} /></div>
     <dl data-chrome class="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">

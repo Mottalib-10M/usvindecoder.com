@@ -50,14 +50,14 @@ export default function CrashRatings({ year: y0, make: m0, model: d0, models: l0
     <div className="rechner not-prose">
       <div className="grid grid-cols-[minmax(0,1fr)] content-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
         <form className="content-start" onSubmit={(e) => e.preventDefault()} aria-label="Crash test ratings lookup">
-          <div className="grid grid-cols-2 gap-x-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4">
             <SelectField id={`${idPrefix}-year`} label="Model year" value={year} onChange={(y) => change(y, make)} options={YEARS(lastYear).map((y) => ({ value: y, label: y }))} />
             <SelectField id={`${idPrefix}-make`} label="Make" value={make} onChange={(m) => change(year, m)} options={(MAKES.includes(make) ? MAKES : [make, ...MAKES]).map((m) => ({ value: m, label: label(m) }))} />
           </div>
           <div className="mt-4 grid grid-cols-1">
             <SelectField id={`${idPrefix}-model`} label="Model (NCAP name)" value={model} onChange={pick} options={(models.includes(model) ? models : [model, ...models]).filter(Boolean).map((m) => ({ value: m, label: m }))} help="NCAP lists body styles and drivetrains separately, so a pickup can have six entries." />
           </div>
-          {risk.length > 0 && <p className="mt-4 text-sm text-navy-700">Rollover risk measured for this model: {[...new Set(risk.map((x) => Math.round(x * 1000) / 10))].join(' %, ')} %. NHTSA turns a risk under 10 % into five stars; this one earns <Stars n={rolloverStars(Math.min(...risk))} />.</p>}
+          {risk.length > 0 && <p className="mt-4 text-sm text-navy-700">Rollover risk measured for this model: {[...new Set(risk.map((x) => Math.round(x * 1000) / 10))].join('%, ')}%. NHTSA turns a risk under 10% into five stars; this one earns <Stars n={rolloverStars(Math.min(...risk))} />.</p>}
         </form>
         <section data-resultat aria-live="polite" className="rounded-xl border border-accent-200 bg-accent-50/60 p-5">
           <p className="text-xs font-semibold uppercase tracking-wide text-accent-700">{state === 'loading' ? 'Asking NHTSA…' : state === 'error' ? 'NHTSA did not answer' : 'NHTSA 5-Star Safety Ratings'}</p>

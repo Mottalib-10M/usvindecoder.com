@@ -33,11 +33,11 @@ const dateEnHaut = !page.tool && !meneParSimu(`${page.intro} ${page.resume}`, bo
 void brandDef; void modelDef;
 ---
 <PageLayout title={page.title} description={page.description} lang={lang} jsonLd={jsonLd} faqs={page.faqs} related={related} sources={sourceList(page.sources)} breadcrumbs={isHome ? [] : [{ label: label(page.id) }]} dateEnHaut={dateEnHaut}>
-  <article>
-    <header class="mb-5">
+  <header slot="bandeau" class="mb-5">
       <h1 class="font-serif text-3xl font-bold leading-tight text-navy-900 md:text-[2.5rem]">{page.h1}</h1>
       <p class="mt-2 max-w-none text-lg text-navy-700">{page.intro}</p>
-    </header>
+  </header>
+  <article>
     {page.tool && <Clamp text={page.resume} id={`clamp-${page.id}`} class="mb-6" />}
     {page.tool && <Tool kind={page.tool} />}
     {!page.tool && <Clamp text={page.resume} id={`clamp-${page.id}`} class="mb-8 mt-2" />}

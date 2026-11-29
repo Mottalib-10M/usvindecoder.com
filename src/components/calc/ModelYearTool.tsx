@@ -42,8 +42,8 @@ export default function ModelYearTool({ make, apiModels, name, years, initialYea
         <section data-resultat aria-live="polite" className="rounded-xl border border-accent-200 bg-accent-50/60 p-5">
           <p className="text-xs font-semibold uppercase tracking-wide text-accent-700">{live ? 'Live answer from the NHTSA Recalls API' : 'From the NHTSA recall file'}</p>
           <p className="mt-1 font-serif text-3xl font-bold text-navy-900"><span className={`tabular-nums ${rows.length ? 'text-red-800' : ''}`}>{rows.length}</span> campaign{rows.length === 1 ? '' : 's'} for the {year} {name}</p>
-          <RecallList rows={rows} max={6} />
         </section>
+        <div aria-live="polite" className="lg:col-span-2"><RecallList rows={rows} max={6} large /></div>
       </div>
     </div>
   );

@@ -70,11 +70,11 @@ export default function FuelEconomy({ year: y0, make: m0, model: d0, models: l0,
     <div className="rechner not-prose">
       <div className="grid grid-cols-[minmax(0,1fr)] content-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="content-start" onSubmit={(e) => e.preventDefault()} aria-label="EPA fuel economy lookup">
-          <div className="grid grid-cols-2 gap-x-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4">
             <SelectField id={`${idPrefix}-year`} label="Model year" value={year} onChange={(y) => toMake(y, make)} options={yearOpts} />
             <SelectField id={`${idPrefix}-make`} label="Make" value={make} onChange={(m) => toMake(year, m)} options={(makes.includes(make) ? makes : [make, ...makes]).map((m) => ({ value: m, label: m }))} />
           </div>
-          <div className="mt-4 grid grid-cols-2 gap-x-4">
+          <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-4">
             <SelectField id={`${idPrefix}-model`} label="Model (EPA name)" value={model} onChange={(m) => toModel(year, make, m)} options={(models.includes(model) ? models : [model, ...models]).map((m) => ({ value: m, label: m }))} />
             <SelectField id={`${idPrefix}-opt`} label="Engine and transmission" value={opt} onChange={(o) => { setOpt(o); updateURL({ id: o }); loadVehicle(o); }} options={opts.map((o) => ({ value: o.value, label: o.text }))} />
           </div>
@@ -101,7 +101,7 @@ export default function FuelEconomy({ year: y0, make: m0, model: d0, models: l0,
               {!isEv && <tr><th scope="row" className="py-1.5 text-left font-normal text-navy-600">Median {refYear} gas or hybrid ({refMedian} mpg)</th><td className="text-right tabular-nums text-navy-900">{usd(median)} a year ({yearCost <= median ? `${usd(median - yearCost)} less` : `${usd(yearCost - median)} more`})</td></tr>}
               <tr><th scope="row" className="py-1.5 text-left font-normal text-navy-600">EPA label estimate</th><td className="text-right tabular-nums text-navy-900">{usd(veh.cost)} a year{veh.range ? ` · range ${veh.range} mi` : ''}</td></tr>
             </tbody></table>
-            <p className="mt-3 text-xs text-navy-600">The EPA label assumes 15,000 miles a year, 55 % in town, at fuel prices fueleconomy.gov publishes; your own miles and price replace them above.</p>
+            <p className="mt-3 text-xs text-navy-600">The EPA label assumes 15,000 miles a year, 55% in town, at fuel prices fueleconomy.gov publishes; your own miles and price replace them above.</p>
           </>) : <p className="mt-2 text-sm text-navy-700">{state === 'loading' ? 'Loading…' : 'Pick a model and an engine to see its EPA rating.'}</p>}
         </section>
       </div>

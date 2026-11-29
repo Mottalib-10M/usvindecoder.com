@@ -38,7 +38,7 @@ const SPECS: Record<string, MiniSpec> = {
     inputs: [{ id: 'risk', label: 'Rollover risk shown by NHTSA', def: 12.5, unit: '%', max: 100, decimals: 1 }],
     run: (v) => {
       const s = rolloverStars(v.risk / 100);
-      return { head: ['Rollover rating', `${'★'.repeat(s)}${'☆'.repeat(5 - s)}`], rows: [['Stars', `${s} of 5`], ['Band', s === 5 ? 'under 10 %' : s === 1 ? 'over 40 %' : `${(5 - s) * 10} to ${(6 - s) * 10} %`]], note: 'Risk of rolling over in a single-vehicle crash, from the static stability factor and the dynamic tip test.' };
+      return { head: ['Rollover rating', `${'★'.repeat(s)}${'☆'.repeat(5 - s)}`], rows: [['Stars', `${s} of 5`], ['Band', s === 5 ? 'under 10%' : s === 1 ? 'over 40%' : `${(5 - s) * 10} to ${(6 - s) * 10}%`]], note: 'Risk of rolling over in a single-vehicle crash, from the static stability factor and the dynamic tip test.' };
     },
   },
   advisory: {
@@ -46,7 +46,7 @@ const SPECS: Record<string, MiniSpec> = {
     inputs: [{ id: 'y', label: 'Year NHTSA received the report', def: 2025, options: yearsOpt }],
     run: (v) => {
       const a = MINI.advisories[String(v.y)];
-      return { head: ['Campaigns with a do-not-drive warning', String(a.dnd)], rows: [['Park-outside warnings (fire risk)', String(a.po)], ['All vehicle campaigns that year', formatNumber(a.all)], ['Share with either warning', `${formatNumber(Math.round(((a.dnd + a.po) / a.all) * 1000) / 10, 1)} %`]] };
+      return { head: ['Campaigns with a do-not-drive warning', String(a.dnd)], rows: [['Park-outside warnings (fire risk)', String(a.po)], ['All vehicle campaigns that year', formatNumber(a.all)], ['Share with either warning', `${formatNumber(Math.round(((a.dnd + a.po) / a.all) * 1000) / 10, 1)}%`]] };
     },
   },
   airbag: {
@@ -54,7 +54,7 @@ const SPECS: Record<string, MiniSpec> = {
     inputs: [{ id: 'b', label: 'Brand', def: 0, options: brandKeys.map((k, i) => ({ value: String(i), label: MINI.airbags[k].name })) }],
     run: (v) => {
       const b = MINI.airbags[brandKeys[v.b] ?? brandKeys[0]];
-      return { head: [`${b.name}: inflator campaigns`, String(b.n)], rows: [['Vehicles covered', mio(b.units)], ['Share of the brand’s campaigns', `${formatNumber(Math.round((b.n / b.all) * 1000) / 10, 1)} %`], ['All brands, same period', `${MINI.airbagsAll.n} campaigns`]] };
+      return { head: [`${b.name}: inflator campaigns`, String(b.n)], rows: [['Vehicles covered', mio(b.units)], ['Share of the brand’s campaigns', `${formatNumber(Math.round((b.n / b.all) * 1000) / 10, 1)}%`], ['All brands, same period', `${MINI.airbagsAll.n} campaigns`]] };
     },
   },
   mpgdiff: {

@@ -41,6 +41,9 @@ h1, h2, h3, h4 { hyphens: auto; overflow-wrap: break-word; }
       radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / .18), rgb(0 0 0 / 0)) right / .75rem 100% no-repeat scroll;
   }
   main :not(.overflow-x-auto) > table { display: block; }
+  [data-indice-defilement]::before { content: attr(data-indice-defilement); display: block; position: sticky; left: 0; width: max-content; margin-bottom: .15rem; font-size: .8rem; line-height: 1.25; color: #475569; }
+  /* l'indice prend la place de la marge haute : il reste collé à son tableau (rythme ≤ 48 px, check-layout) */
+  main table[data-indice-defilement], main .overflow-x-auto[data-indice-defilement] { margin-top: .75rem; }
 }
 
 /* Aide d'un champ (RECETTE §10.3) : dans une rangée à deux champs, si le voisin de droite n'a pas
@@ -62,6 +65,9 @@ h1 { font-weight: 700; } h2 { font-weight: 650; } h3 { font-weight: 600; }
 .prose table, table.journal { font-variant-numeric: tabular-nums; border-collapse: collapse; }
 .prose thead th, table.journal thead th { font-variant: small-caps; letter-spacing: .02em; border-bottom: 1px solid var(--color-navy-300); background: transparent; }
 .prose td, .prose th, table.journal td, table.journal th { border-left: 0; border-right: 0; }
+/* hors .prose, les tableaux journal n'avaient aucune marge de cellule : « 1 » collé à « 5 of 5 » se lisait « 15 of 5 » (pages modèle et marque, 2026-11-29) */
+:not(.prose) > .overflow-x-auto > table.journal :is(td, th) { padding: .4em .75em; }
+:not(.prose) > .overflow-x-auto > table.journal :is(td, th):first-child { padding-left: 0; }
 
 /* Codes et identifiants longs (noms d'API, numéros de campagne) : jamais de débordement à 320 px. */
 .prose code { overflow-wrap: anywhere; }
@@ -82,16 +88,22 @@ header nav[aria-label] { background: #0A3161; border-bottom: 5px solid #B31942; 
 header nav[aria-label] > div:first-child, header nav[aria-label] > div:first-child a, header nav[aria-label] > div:first-child button, header nav[aria-label] > div:first-child span { color: #FFFFFF; }
 header nav[aria-label] > div:first-child a:hover, header nav[aria-label] .nav-dropdown-trigger:hover { background: rgba(255,255,255,.14); }
 header nav[aria-label] .nav-dropdown-panel, header nav[aria-label] .nav-dropdown-panel * { color: #0F172A; }
+/* les liens du menu ouvert étaient blancs sur blanc : la règle « > div:first-child a » ci-dessus est plus forte */
+header nav[aria-label] > div:first-child .nav-dropdown-panel :is(a, span, p, li) { color: #0F172A; }
 header nav[aria-label] .nav-dropdown-panel { background: #FFFFFF; }
 #mobile-menu { background: #FFFFFF; }
 #mobile-menu, #mobile-menu a, #mobile-menu span, #mobile-menu button { color: #0F172A; }
 header nav[aria-label] img { background: #FFFFFF; border-radius: 7px; padding: 2px; }
-main article > header:has(h1) { background: #0A3161; box-shadow: 0 0 0 100vmax #0A3161; clip-path: inset(0 -100vmax); padding-top: 0; padding-bottom: 1.4rem; margin-bottom: 0; border: 0; }
-:is(main article > header:has(h1)), :is(main article > header:has(h1)) :not(svg, svg *) { color: #FFFFFF; border-color: rgba(255,255,255,.35); }
-:is(main article > header:has(h1)) a { text-decoration: underline; text-decoration-color: #B31942; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-:is(main article > header:has(h1)) h1 { letter-spacing: -0.02em; }
-:is(main article > header:has(h1)) :is(a,li,div,span)[class*="bg-"]:not(h1) { background: rgba(255,255,255,.12); }
-:is(main article > header:has(h1)) :is(a,button)[class*="bg-"] { background: #B31942; color: #FFFFFF; border-color: #B31942; text-decoration: none; }
+/* Un seul conteneur peint (recette « bandeau unique », 2026-11-29) : [data-bandeau] porte fil d'Ariane, titre et chapeau sur toutes les pages (le fil d'Ariane restait gris sur un ruban blanc, une bande blanche de 12 px séparait l'en-tête du bandeau sur l'accueil, et les pages À propos, méthode et légales n'avaient pas de bandeau). */
+main [data-bandeau] { background: #0A3161; }
+main [data-bandeau] header:has(h1) { padding-top: 0; padding-bottom: 1.1rem; margin-bottom: 0; border: 0; }
+main [data-bandeau] nav[aria-label] :is(a,span,li), main [data-bandeau] > div > div > p, main [data-bandeau] > div > div > p * { color: #FFFFFF; }
+main [data-bandeau] nav[aria-label] a { text-decoration: underline; text-decoration-color: rgba(255,255,255,.6); text-underline-offset: 3px; }
+:is(main [data-bandeau] header:has(h1)), :is(main [data-bandeau] header:has(h1)) :not(svg, svg *) { color: #FFFFFF; border-color: rgba(255,255,255,.35); }
+:is(main [data-bandeau] header:has(h1)) a { text-decoration: underline; text-decoration-color: #B31942; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+:is(main [data-bandeau] header:has(h1)) h1 { letter-spacing: -0.02em; }
+:is(main [data-bandeau] header:has(h1)) :is(a,li,div,span)[class*="bg-"]:not(h1) { background: rgba(255,255,255,.12); }
+:is(main [data-bandeau] header:has(h1)) :is(a,button)[class*="bg-"] { background: #B31942; color: #FFFFFF; border-color: #B31942; text-decoration: none; }
 main astro-island > div[class*="rounded"]:first-child { background: #FFFFFF; border-top: 6px solid #B31942; }
 main > div.max-w-6xl > :is(section,div.prose,div.clamp):nth-of-type(odd) { background: #E2E6EC; box-shadow: 0 0 0 100vmax #E2E6EC; clip-path: inset(0 -100vmax); padding-top: 1.2rem; padding-bottom: 1.2rem; }
 main h2:not(footer h2) { color: #0A3161; text-decoration: none; border-bottom: 5px solid #B31942; padding-bottom: .3rem; width: fit-content; }
@@ -104,7 +116,11 @@ main .bg-accent-50 { background: #F0F3F6; border-left: 6px solid #B31942; }
 main table thead th { color: #0A3161; border-bottom: 3px solid #B31942; }
 main table tbody tr:first-child > * { border-top: 4px solid #FFFFFF; }
 main :is([aria-live], [role="status"], output) :is([class*="text-2xl"], [class*="text-3xl"], [class*="text-4xl"]):not(h1,h2) { color: #B31942; font-size: 2.2rem; line-height: 1.15; }
+/* tuiles en 3 colonnes du décodeur : à 2,2rem les étoiles NCAP débordaient de leur tuile et « 18 mpg » passait sur deux lignes (check-rendu 2026-11-29) */
+main [aria-live] :is(.grid-cols-2, .grid-cols-3) > div > p[class*="text-2xl"] { font-size: 1.5rem; }
 footer { background: #061A33; border-top: 6px solid #B31942; }
 footer, footer *:not(svg, svg *) { color: #E5E7EB; border-color: rgba(255,255,255,.18); }
 footer [class*="bg-"]:not(footer) { background: transparent; }
 footer a { text-decoration-color: #B31942; }
+/* Mini-simulateurs : formulaire court collant à côté d'un résultat long (vide de 268 à 290 px sous le formulaire, check-rendu 2026-11-29) ; seulement en deux colonnes et sur un écran assez haut pour le montrer en entier. */
+@media (min-width: 768px) and (min-height: 640px) { main [data-mini] > .grid > form { position: sticky; top: 5.5rem; align-self: start; } }
