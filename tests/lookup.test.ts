@@ -15,6 +15,7 @@ describe('codes de version', () => {
   it('AMG gardé', () => { expect(versionCodes('C-Class', 'AMG C43')).toContain('AMG C43'); });
   it('finitions sans code : rien', () => { expect(versionCodes('Equinox', 'LT (1LT)')).toEqual([]); expect(versionCodes('F-150', 'XLT')).toEqual([]); expect(versionCodes('X5', 'xDrive40i')).toEqual([]); });
   it('code égal au modèle écarté', () => { expect(versionCodes('Q5', 'Q5')).toEqual([]); });
+  it('rappels : YZF-R1 essaie aussi YZFR1', () => { expect(recallCandidates('YZF-R1')).toContain('YZFR1'); });
   it('rappels : Silverado + série 1500', () => { expect(recallCandidates('Silverado', 'LT', '1500')).toEqual(['Silverado', 'Silverado 1500']); });
 });
 

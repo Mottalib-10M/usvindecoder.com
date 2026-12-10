@@ -51,6 +51,9 @@ export function versionCodes(model: string, trim = '', series = ''): string[] {
 /** Noms à essayer sur l'API des rappels : le modèle vPIC, « Silverado 1500 » quand la série est un tonnage, puis les codes de version. */
 export function recallCandidates(model: string, trim = '', series = ''): string[] {
   const out = [model];
+  // La base des rappels écrit parfois le nom sans ponctuation (« YZFR1 ») et ne le liste plus pour certaines années.
+  const bare = normName(model);
+  if (bare && bare !== (model || '').toUpperCase()) out.push(bare);
   if (/^\d{4}(HD)?$/i.test((series || '').trim()) && !model.includes(series)) out.push(`${model} ${series.trim()}`);
   out.push(...versionCodes(model, trim, series));
   return [...new Set(out.filter(Boolean))];

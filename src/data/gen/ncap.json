@@ -1,6 +1,6 @@
 {
 "source": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
-"retrieved_at": "2026-10-26",
+"retrieved_at": "2026-12-10",
 "models": {
 "f-150": {
 "2015": [
@@ -1163,7 +1163,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 109,
+"complaints": 113,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -1176,7 +1176,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.164,
-"complaints": 109,
+"complaints": 113,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -1189,7 +1189,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 109,
+"complaints": 113,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -1202,7 +1202,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.164,
-"complaints": 109,
+"complaints": 113,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -1215,7 +1215,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 109,
+"complaints": 113,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -1228,7 +1228,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.164,
-"complaints": 109,
+"complaints": 113,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -1241,7 +1241,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.0,
-"complaints": 19,
+"complaints": 20,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -1269,7 +1269,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.164,
-"complaints": 12,
+"complaints": 19,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1282,7 +1282,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 12,
+"complaints": 19,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1295,7 +1295,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 12,
+"complaints": 19,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1308,7 +1308,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.164,
-"complaints": 12,
+"complaints": 19,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1321,7 +1321,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 12,
+"complaints": 19,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1334,7 +1334,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.164,
-"complaints": 12,
+"complaints": 19,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1347,7 +1347,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.0,
-"complaints": 6,
+"complaints": 8,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1420,19 +1420,6 @@
 "ldw": "No"
 },
 {
-"id": 23146,
-"desc": "2027 FORD F-150 SUPER CREW PU/CC HEV 4WD",
-"overall": 5,
-"front": 5,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.0,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
-{
 "id": 23148,
 "desc": "2027 FORD F-150 SUPER CREW PU/CC ICE RWD",
 "overall": 5,
@@ -1453,6 +1440,19 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23146,
+"desc": "2027 FORD F-150 SUPER CREW PU/CC HEV 4WD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.0,
 "complaints": 0,
 "investigations": 0,
 "fcw": "No",
@@ -1906,8 +1906,8 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.151,
-"complaints": 107,
-"investigations": 0,
+"complaints": 114,
+"investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
 },
@@ -1919,8 +1919,8 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.147,
-"complaints": 107,
-"investigations": 0,
+"complaints": 114,
+"investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
 },
@@ -1960,8 +1960,8 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.151,
-"complaints": 42,
-"investigations": 0,
+"complaints": 55,
+"investigations": 1,
 "fcw": "No",
 "ldw": "No"
 },
@@ -1973,8 +1973,8 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.147,
-"complaints": 42,
-"investigations": 0,
+"complaints": 55,
+"investigations": 1,
 "fcw": "No",
 "ldw": "No"
 },
@@ -1986,7 +1986,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.151,
-"complaints": 0,
+"complaints": 1,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -1999,7 +1999,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.147,
-"complaints": 0,
+"complaints": 1,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -2009,11 +2009,11 @@
 {
 "id": 23143,
 "desc": "2027 FORD EXPLORER SUV HEV 4WD",
-"overall": null,
-"front": null,
-"side": null,
-"rollover": null,
-"rollRisk": 0.0,
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.151,
 "complaints": 0,
 "investigations": 0,
 "fcw": "No",
@@ -2022,11 +2022,11 @@
 {
 "id": 23142,
 "desc": "2027 FORD EXPLORER SUV HEV RWD",
-"overall": null,
-"front": null,
-"side": null,
-"rollover": null,
-"rollRisk": 0.0,
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.147,
 "complaints": 0,
 "investigations": 0,
 "fcw": "No",
@@ -2545,7 +2545,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.174,
-"complaints": 26,
+"complaints": 30,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -2558,7 +2558,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.169,
-"complaints": 26,
+"complaints": 30,
 "investigations": 0,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -2571,7 +2571,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.174,
-"complaints": 1,
+"complaints": 2,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -2584,7 +2584,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.169,
-"complaints": 1,
+"complaints": 2,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -2597,7 +2597,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.143,
-"complaints": 4,
+"complaints": 5,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -2664,7 +2664,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.143,
-"complaints": 1,
+"complaints": 2,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -3598,7 +3598,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.198,
-"complaints": 108,
+"complaints": 122,
 "investigations": 1,
 "fcw": "Standard & Optional",
 "ldw": "Standard & Optional"
@@ -3611,7 +3611,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 108,
+"complaints": 122,
 "investigations": 1,
 "fcw": "Standard & Optional",
 "ldw": "Standard & Optional"
@@ -3624,7 +3624,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 108,
+"complaints": 122,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -3637,7 +3637,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 108,
+"complaints": 122,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -3650,7 +3650,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 108,
+"complaints": 122,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -3663,7 +3663,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 108,
+"complaints": 122,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -3678,7 +3678,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.198,
-"complaints": 119,
+"complaints": 153,
 "investigations": 1,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -3691,7 +3691,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 119,
+"complaints": 153,
 "investigations": 1,
 "fcw": "Standard & Optional",
 "ldw": "Standard"
@@ -3704,7 +3704,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 119,
+"complaints": 153,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -3717,7 +3717,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 119,
+"complaints": 153,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -3730,7 +3730,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 119,
+"complaints": 153,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -3743,10 +3743,90 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 119,
+"complaints": 153,
 "investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
+}
+],
+"2027": [
+{
+"id": 23570,
+"desc": "2027 CHEVROLET SILVERADO 1500 PU/CC ICE RWD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23569,
+"desc": "2027 CHEVROLET SILVERADO 1500 PU/CC ICE 4WD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23568,
+"desc": "2027 CHEVROLET SILVERADO 1500 PU/EC ICE RWD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23567,
+"desc": "2027 CHEVROLET SILVERADO 1500 PU/EC ICE 4WD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23566,
+"desc": "2027 CHEVROLET SILVERADO 1500 PU/RC ICE RWD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23564,
+"desc": "2027 CHEVROLET SILVERADO 1500 PU/RC ICE 4WD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
 }
 ]
 },
@@ -4092,7 +4172,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.174,
-"complaints": 236,
+"complaints": 254,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -4105,7 +4185,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 236,
+"complaints": 254,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -4118,7 +4198,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.099,
-"complaints": 165,
+"complaints": 168,
 "investigations": 1,
 "fcw": "Standard & Optional",
 "ldw": "Standard & Optional"
@@ -4131,39 +4211,13 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.097,
-"complaints": 165,
+"complaints": 168,
 "investigations": 1,
 "fcw": "Standard & Optional",
 "ldw": "Standard & Optional"
 }
 ],
 "2026": [
-{
-"id": 21825,
-"desc": "2026 CHEVROLET EQUINOX EV SUV BEV AWD",
-"overall": 5,
-"front": 5,
-"side": 5,
-"rollover": 5,
-"rollRisk": 0.099,
-"complaints": 11,
-"investigations": 1,
-"fcw": "Standard",
-"ldw": "Standard"
-},
-{
-"id": 21824,
-"desc": "2026 CHEVROLET EQUINOX EV SUV BEV FWD",
-"overall": 5,
-"front": 5,
-"side": 5,
-"rollover": 5,
-"rollRisk": 0.097,
-"complaints": 11,
-"investigations": 1,
-"fcw": "Standard",
-"ldw": "Standard"
-},
 {
 "id": 21823,
 "desc": "2026 CHEVROLET EQUINOX SUV N/A AWD",
@@ -4172,7 +4226,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.174,
-"complaints": 75,
+"complaints": 96,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -4185,10 +4239,90 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 75,
+"complaints": 96,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
+},
+{
+"id": 21825,
+"desc": "2026 CHEVROLET EQUINOX EV SUV BEV AWD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 5,
+"rollRisk": 0.099,
+"complaints": 12,
+"investigations": 1,
+"fcw": "Standard",
+"ldw": "Standard"
+},
+{
+"id": 21824,
+"desc": "2026 CHEVROLET EQUINOX EV SUV BEV FWD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 5,
+"rollRisk": 0.097,
+"complaints": 12,
+"investigations": 1,
+"fcw": "Standard",
+"ldw": "Standard"
+}
+],
+"2027": [
+{
+"id": 23622,
+"desc": "2027 CHEVROLET EQUINOX SUV ICE FWD",
+"overall": 5,
+"front": 4,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.185,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23621,
+"desc": "2027 CHEVROLET EQUINOX SUV ICE AWD",
+"overall": 5,
+"front": 4,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.174,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23624,
+"desc": "2027 CHEVROLET EQUINOX EV SUV BEV FWD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 5,
+"rollRisk": 0.097,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23623,
+"desc": "2027 CHEVROLET EQUINOX EV SUV BEV AWD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 5,
+"rollRisk": 0.099,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
 }
 ]
 },
@@ -4664,7 +4798,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 90,
+"complaints": 99,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -4677,7 +4811,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 90,
+"complaints": 99,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -4703,7 +4837,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.133,
-"complaints": 10,
+"complaints": 11,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -5186,7 +5320,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.097,
-"complaints": 173,
+"complaints": 185,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -5199,7 +5333,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.097,
-"complaints": 173,
+"complaints": 185,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -5242,7 +5376,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.097,
-"complaints": 0,
+"complaints": 1,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -5255,7 +5389,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.097,
-"complaints": 0,
+"complaints": 1,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -5825,7 +5959,7 @@
 "side": null,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 112,
+"complaints": 127,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -5838,7 +5972,7 @@
 "side": null,
 "rollover": 4,
 "rollRisk": 0.198,
-"complaints": 112,
+"complaints": 127,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -5851,7 +5985,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 112,
+"complaints": 127,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -5864,7 +5998,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.198,
-"complaints": 112,
+"complaints": 127,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -5885,21 +6019,8 @@
 ],
 "2026": [
 {
-"id": 21678,
-"desc": "2026 TOYOTA TACOMA HYBRID PU/CC HEV 4WD",
-"overall": 4,
-"front": 3,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.185,
-"complaints": 0,
-"investigations": 0,
-"fcw": "Standard",
-"ldw": "Standard"
-},
-{
 "id": 21677,
-"desc": "2026 TOYOTA TACOMA PU/EC N/A AWD",
+"desc": "2026 TOYOTA TACOMA PU/EC ICE 4WD",
 "overall": null,
 "front": null,
 "side": null,
@@ -5908,7 +6029,7 @@
 "complaints": 0,
 "investigations": 0,
 "fcw": "Standard",
-"ldw": "Standard"
+"ldw": "No"
 },
 {
 "id": 21676,
@@ -5925,7 +6046,7 @@
 },
 {
 "id": 21675,
-"desc": "2026 TOYOTA TACOMA PU/CC N/A AWD",
+"desc": "2026 TOYOTA TACOMA PU/CC ICE 4WD",
 "overall": 4,
 "front": 3,
 "side": 5,
@@ -5934,7 +6055,7 @@
 "complaints": 0,
 "investigations": 0,
 "fcw": "Standard",
-"ldw": "Standard"
+"ldw": "No"
 },
 {
 "id": 21674,
@@ -5948,12 +6069,10 @@
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
-}
-],
-"2027": [
+},
 {
-"id": 22745,
-"desc": "2027 TOYOTA TACOMA HYBRID PU/CC HEV 4WD",
+"id": 21678,
+"desc": "2026 TOYOTA TACOMA HYBRID PU/CC HEV 4WD",
 "overall": 4,
 "front": 3,
 "side": 5,
@@ -5961,9 +6080,11 @@
 "rollRisk": 0.185,
 "complaints": 0,
 "investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
+"fcw": "Standard",
+"ldw": "Standard"
+}
+],
+"2027": [
 {
 "id": 22749,
 "desc": "2027 TOYOTA TACOMA PU/EC ICE RWD",
@@ -5979,7 +6100,7 @@
 },
 {
 "id": 22748,
-"desc": "2027 TOYOTA TACOMA PU/EC ICE AWD",
+"desc": "2027 TOYOTA TACOMA PU/EC ICE 4WD",
 "overall": null,
 "front": null,
 "side": null,
@@ -6005,7 +6126,20 @@
 },
 {
 "id": 22746,
-"desc": "2027 TOYOTA TACOMA PU/CC ICE AWD",
+"desc": "2027 TOYOTA TACOMA PU/CC ICE 4WD",
+"overall": 4,
+"front": 3,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.185,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 22745,
+"desc": "2027 TOYOTA TACOMA HYBRID PU/CC HEV 4WD",
 "overall": 4,
 "front": 3,
 "side": 5,
@@ -6399,7 +6533,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 261,
+"complaints": 289,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -6412,7 +6546,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 261,
+"complaints": 289,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -6438,7 +6572,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 29,
+"complaints": 30,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -6451,13 +6585,39 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 29,
+"complaints": 30,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
 }
 ],
 "2026": [
+{
+"id": 20886,
+"desc": "2026 HONDA CR-V SUV N/A AWD",
+"overall": 5,
+"front": 4,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.155,
+"complaints": 204,
+"investigations": 0,
+"fcw": "Standard",
+"ldw": "Standard"
+},
+{
+"id": 20885,
+"desc": "2026 HONDA CR-V SUV N/A FWD",
+"overall": 5,
+"front": 4,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.155,
+"complaints": 204,
+"investigations": 0,
+"fcw": "Standard",
+"ldw": "Standard"
+},
 {
 "id": 22061,
 "desc": "2026 HONDA CR-V FCEV SUV FCV FWD",
@@ -6479,7 +6639,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 4,
+"complaints": 6,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -6492,65 +6652,13 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.155,
-"complaints": 4,
-"investigations": 0,
-"fcw": "Standard",
-"ldw": "Standard"
-},
-{
-"id": 20886,
-"desc": "2026 HONDA CR-V SUV N/A AWD",
-"overall": 5,
-"front": 4,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.155,
-"complaints": 167,
-"investigations": 0,
-"fcw": "Standard",
-"ldw": "Standard"
-},
-{
-"id": 20885,
-"desc": "2026 HONDA CR-V SUV N/A FWD",
-"overall": 5,
-"front": 4,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.155,
-"complaints": 167,
+"complaints": 6,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
 }
 ],
 "2027": [
-{
-"id": 22659,
-"desc": "2027 HONDA CR-V HYBRID SUV HEV FWD",
-"overall": 5,
-"front": 4,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.155,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
-{
-"id": 22658,
-"desc": "2027 HONDA CR-V HYBRID SUV HEV AWD",
-"overall": 5,
-"front": 4,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.155,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
 {
 "id": 22661,
 "desc": "2027 HONDA CR-V SUV ICE FWD",
@@ -6567,6 +6675,32 @@
 {
 "id": 22660,
 "desc": "2027 HONDA CR-V SUV ICE AWD",
+"overall": 5,
+"front": 4,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.155,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 22659,
+"desc": "2027 HONDA CR-V HYBRID SUV HEV FWD",
+"overall": 5,
+"front": 4,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.155,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 22658,
+"desc": "2027 HONDA CR-V HYBRID SUV HEV AWD",
 "overall": 5,
 "front": 4,
 "side": 5,
@@ -7220,7 +7354,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.095,
-"complaints": 76,
+"complaints": 83,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -7233,7 +7367,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.095,
-"complaints": 8,
+"complaints": 9,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -7246,7 +7380,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.095,
-"complaints": 6,
+"complaints": 8,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -7254,8 +7388,8 @@
 ],
 "2026": [
 {
-"id": 20898,
-"desc": "2026 HONDA CIVIC HATCHBACK HYBRID 5 HB HEV FWD",
+"id": 20897,
+"desc": "2026 HONDA CIVIC HATCHBACK 5 HB N/A FWD",
 "overall": 5,
 "front": 4,
 "side": 5,
@@ -7267,8 +7401,8 @@
 "ldw": "Standard"
 },
 {
-"id": 20897,
-"desc": "2026 HONDA CIVIC HATCHBACK 5 HB N/A FWD",
+"id": 20898,
+"desc": "2026 HONDA CIVIC HATCHBACK HYBRID 5 HB HEV FWD",
 "overall": 5,
 "front": 4,
 "side": 5,
@@ -7293,6 +7427,19 @@
 "ldw": "Standard"
 },
 {
+"id": 20894,
+"desc": "2026 HONDA CIVIC SEDAN 4 DR N/A FWD",
+"overall": 5,
+"front": 4,
+"side": 5,
+"rollover": 5,
+"rollRisk": 0.095,
+"complaints": 36,
+"investigations": 0,
+"fcw": "Standard",
+"ldw": "Standard"
+},
+{
 "id": 20895,
 "desc": "2026 HONDA CIVIC SEDAN HYBRID 4 DR HEV FWD",
 "overall": 5,
@@ -7301,19 +7448,6 @@
 "rollover": 5,
 "rollRisk": 0.095,
 "complaints": 0,
-"investigations": 0,
-"fcw": "Standard",
-"ldw": "Standard"
-},
-{
-"id": 20894,
-"desc": "2026 HONDA CIVIC SEDAN 4 DR N/A FWD",
-"overall": 5,
-"front": 4,
-"side": 5,
-"rollover": 5,
-"rollRisk": 0.095,
-"complaints": 32,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -7334,8 +7468,8 @@
 ],
 "2027": [
 {
-"id": 22655,
-"desc": "2027 HONDA CIVIC HATCHBACK HYBRID 5 HB HEV FWD",
+"id": 22657,
+"desc": "2027 HONDA CIVIC HATCHBACK 5 HB ICE FWD",
 "overall": 5,
 "front": 4,
 "side": 5,
@@ -7347,8 +7481,8 @@
 "ldw": "No"
 },
 {
-"id": 22657,
-"desc": "2027 HONDA CIVIC HATCHBACK 5 HB ICE FWD",
+"id": 22655,
+"desc": "2027 HONDA CIVIC HATCHBACK HYBRID 5 HB HEV FWD",
 "overall": 5,
 "front": 4,
 "side": 5,
@@ -7373,8 +7507,8 @@
 "ldw": "No"
 },
 {
-"id": 22654,
-"desc": "2027 HONDA CIVIC SEDAN HYBRID 4 DR HEV FWD",
+"id": 22656,
+"desc": "2027 HONDA CIVIC SEDAN 4 DR ICE FWD",
 "overall": 5,
 "front": 4,
 "side": 5,
@@ -7386,8 +7520,8 @@
 "ldw": "No"
 },
 {
-"id": 22656,
-"desc": "2027 HONDA CIVIC SEDAN 4 DR ICE FWD",
+"id": 22654,
+"desc": "2027 HONDA CIVIC SEDAN HYBRID 4 DR HEV FWD",
 "overall": 5,
 "front": 4,
 "side": 5,
@@ -7742,8 +7876,8 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.095,
-"complaints": 95,
-"investigations": 0,
+"complaints": 117,
+"investigations": 1,
 "fcw": "Standard",
 "ldw": "Standard"
 }
@@ -7770,7 +7904,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.095,
-"complaints": 12,
+"complaints": 17,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9337,7 +9471,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 80,
+"complaints": 86,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9350,7 +9484,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 80,
+"complaints": 86,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9376,7 +9510,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 37,
+"complaints": 42,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9389,7 +9523,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 37,
+"complaints": 42,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9404,7 +9538,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 29,
+"complaints": 42,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9417,7 +9551,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 29,
+"complaints": 42,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9430,7 +9564,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 25,
+"complaints": 32,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9443,7 +9577,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 25,
+"complaints": 32,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9456,7 +9590,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 21,
+"complaints": 28,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9469,7 +9603,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.185,
-"complaints": 21,
+"complaints": 28,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9482,7 +9616,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 20,
+"complaints": 33,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -9495,39 +9629,13 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.191,
-"complaints": 20,
+"complaints": 33,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
 }
 ],
 "2027": [
-{
-"id": 23089,
-"desc": "2027 JEEP GRAND CHEROKEE (V6) SUV ICE RWD",
-"overall": 5,
-"front": 5,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.191,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
-{
-"id": 23088,
-"desc": "2027 JEEP GRAND CHEROKEE (V6) SUV ICE 4WD",
-"overall": 5,
-"front": 5,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.179,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
 {
 "id": 23085,
 "desc": "2027 JEEP GRAND CHEROKEE SUV ICE RWD",
@@ -9555,26 +9663,26 @@
 "ldw": "No"
 },
 {
-"id": 23091,
-"desc": "2027 JEEP GRAND CHEROKEE L (V6) SUV ICE RWD",
+"id": 23089,
+"desc": "2027 JEEP GRAND CHEROKEE (V6) SUV ICE RWD",
 "overall": 5,
 "front": 5,
 "side": 5,
 "rollover": 4,
-"rollRisk": 0.185,
+"rollRisk": 0.191,
 "complaints": 0,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
 },
 {
-"id": 23090,
-"desc": "2027 JEEP GRAND CHEROKEE L (V6) SUV ICE 4WD",
+"id": 23088,
+"desc": "2027 JEEP GRAND CHEROKEE (V6) SUV ICE 4WD",
 "overall": 5,
 "front": 5,
 "side": 5,
 "rollover": 4,
-"rollRisk": 0.185,
+"rollRisk": 0.179,
 "complaints": 0,
 "investigations": 0,
 "fcw": "No",
@@ -9596,6 +9704,32 @@
 {
 "id": 23086,
 "desc": "2027 JEEP GRAND CHEROKEE L SUV ICE 4WD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.185,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23091,
+"desc": "2027 JEEP GRAND CHEROKEE L (V6) SUV ICE RWD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.185,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 23090,
+"desc": "2027 JEEP GRAND CHEROKEE L (V6) SUV ICE 4WD",
 "overall": 5,
 "front": 5,
 "side": 5,
@@ -10236,7 +10370,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 197,
+"complaints": 226,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10249,7 +10383,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 197,
+"complaints": 226,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10264,7 +10398,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 53,
+"complaints": 67,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10277,7 +10411,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 53,
+"complaints": 67,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10290,7 +10424,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 25,
+"complaints": 39,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -10303,26 +10437,13 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
-"complaints": 25,
+"complaints": 39,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
 }
 ],
 "2027": [
-{
-"id": 22620,
-"desc": "2027 NISSAN ROGUE HYBRID SUV HEV AWD",
-"overall": null,
-"front": null,
-"side": null,
-"rollover": null,
-"rollRisk": 0.0,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
 {
 "id": 22622,
 "desc": "2027 NISSAN ROGUE SUV ICE FWD",
@@ -10344,6 +10465,19 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.179,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 22620,
+"desc": "2027 NISSAN ROGUE HYBRID SUV HEV AWD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
 "complaints": 0,
 "investigations": 0,
 "fcw": "No",
@@ -10592,7 +10726,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.079,
-"complaints": 108,
+"complaints": 125,
 "investigations": 4,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10605,7 +10739,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.097,
-"complaints": 108,
+"complaints": 125,
 "investigations": 4,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10620,7 +10754,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.089,
-"complaints": 419,
+"complaints": 501,
 "investigations": 4,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10633,7 +10767,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.086,
-"complaints": 419,
+"complaints": 501,
 "investigations": 4,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -10674,7 +10808,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.089,
-"complaints": 0,
+"complaints": 14,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -10687,7 +10821,7 @@
 "side": 5,
 "rollover": 5,
 "rollRisk": 0.086,
-"complaints": 0,
+"complaints": 14,
 "investigations": 0,
 "fcw": "No",
 "ldw": "No"
@@ -11244,7 +11378,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.174,
-"complaints": 293,
+"complaints": 304,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -11257,7 +11391,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.159,
-"complaints": 293,
+"complaints": 304,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -11270,7 +11404,7 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.174,
-"complaints": 148,
+"complaints": 161,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
@@ -11283,26 +11417,13 @@
 "side": null,
 "rollover": null,
 "rollRisk": 0.0,
-"complaints": 4,
+"complaints": 5,
 "investigations": 0,
 "fcw": "Standard",
 "ldw": "Standard"
 }
 ],
 "2026": [
-{
-"id": 21144,
-"desc": "2026 HYUNDAI TUCSON HYBRID SUV HEV AWD",
-"overall": 5,
-"front": 5,
-"side": 5,
-"rollover": 4,
-"rollRisk": 0.174,
-"complaints": 34,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
 {
 "id": 21143,
 "desc": "2026 HYUNDAI TUCSON SUV N/A AWD",
@@ -11311,10 +11432,10 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.174,
-"complaints": 64,
+"complaints": 69,
 "investigations": 0,
-"fcw": "No",
-"ldw": "No"
+"fcw": "Standard",
+"ldw": "Standard"
 },
 {
 "id": 21142,
@@ -11324,10 +11445,23 @@
 "side": 5,
 "rollover": 4,
 "rollRisk": 0.159,
-"complaints": 64,
+"complaints": 69,
 "investigations": 0,
-"fcw": "No",
-"ldw": "No"
+"fcw": "Standard",
+"ldw": "Standard"
+},
+{
+"id": 21144,
+"desc": "2026 HYUNDAI TUCSON HYBRID SUV HEV AWD",
+"overall": 5,
+"front": 5,
+"side": 5,
+"rollover": 4,
+"rollRisk": 0.174,
+"complaints": 37,
+"investigations": 0,
+"fcw": "Standard",
+"ldw": "Standard"
 },
 {
 "id": 21477,
@@ -11350,39 +11484,13 @@
 "side": null,
 "rollover": null,
 "rollRisk": 0.0,
-"complaints": 1,
+"complaints": 3,
 "investigations": 0,
-"fcw": "No",
-"ldw": "No"
+"fcw": "Standard",
+"ldw": "Standard"
 }
 ],
 "2027": [
-{
-"id": 22640,
-"desc": "2027 HYUNDAI TUCSON HYBRID SUV HEV AWD",
-"overall": null,
-"front": null,
-"side": null,
-"rollover": null,
-"rollRisk": 0.0,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
-{
-"id": 22637,
-"desc": "2027 HYUNDAI TUCSON HYBRID SUV HEV FWD",
-"overall": null,
-"front": null,
-"side": null,
-"rollover": null,
-"rollRisk": 0.0,
-"complaints": 0,
-"investigations": 0,
-"fcw": "No",
-"ldw": "No"
-},
 {
 "id": 22636,
 "desc": "2027 HYUNDAI TUCSON SUV ICE FWD",
@@ -11399,6 +11507,32 @@
 {
 "id": 22635,
 "desc": "2027 HYUNDAI TUCSON SUV ICE AWD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 22640,
+"desc": "2027 HYUNDAI TUCSON HYBRID SUV HEV AWD",
+"overall": null,
+"front": null,
+"side": null,
+"rollover": null,
+"rollRisk": 0.0,
+"complaints": 0,
+"investigations": 0,
+"fcw": "No",
+"ldw": "No"
+},
+{
+"id": 22637,
+"desc": "2027 HYUNDAI TUCSON HYBRID SUV HEV FWD",
 "overall": null,
 "front": null,
 "side": null,

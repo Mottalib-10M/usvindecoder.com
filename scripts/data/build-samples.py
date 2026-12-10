@@ -78,6 +78,13 @@ def recalls(make, model, year):
     j['_model'] = model
     if j.get('Count'):
         return j
+    # La liste des modèles ne cite plus toujours le nom sans ponctuation (2009 YAMAHA : plus de YZFR1) : on l'essaie d'abord.
+    alt = norm(model)
+    if alt != model.upper():
+        k = recall_call(make, alt, year)
+        if k.get('Count'):
+            k['_model'] = alt
+            return k
     names = [r['model'] for r in get(f'{NHTSA}/products/vehicle/models?modelYear={year}&make={q(make)}&issueType=r').get('results', [])]
     names = sorted({n for n in names if not n.lower().startswith(('redundant', 'duplicate'))})
     pick = [n for n in names if norm(n) == norm(model)] or [n for n in names if norm(n).startswith(norm(model))]

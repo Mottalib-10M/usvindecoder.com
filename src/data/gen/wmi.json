@@ -1,5 +1,5 @@
 {
-"retrieved_at": "2026-10-26",
+"retrieved_at": "2026-12-10",
 "source": "https://vpic.nhtsa.dot.gov/api/",
 "wmi": {
 "19U": {
@@ -2807,11 +2807,6 @@
 "make": "Honda",
 "type": "motorcycle"
 },
-"RLL": {
-"country": "Vietnam",
-"make": "Vinfast Jsc",
-"type": "mpv"
-},
 "RSA": {
 "country": "Saudi Arabia",
 "make": "Freightliner",
@@ -2824,17 +2819,17 @@
 },
 "SAD": {
 "country": "United Kingdom",
-"make": "Jaguar Land Rover",
+"make": "Jaguar Land Rover; Jlr",
 "type": "mpv"
 },
 "SAJ": {
 "country": "United Kingdom",
-"make": "Jaguar Land Rover",
+"make": "Jaguar Land Rover; Jlr",
 "type": "car"
 },
 "SAL": {
 "country": "United Kingdom",
-"make": "Jaguar Land Rover",
+"make": "Jaguar Land Rover; Jlr",
 "type": "mpv"
 },
 "SAT": {
@@ -2951,6 +2946,11 @@
 "country": "Spain",
 "make": "Suzuki",
 "type": "motorcycle"
+},
+"VYF": {
+"country": "France",
+"make": "Stellantis",
+"type": "lsv"
 },
 "W0V": {
 "country": "United States",

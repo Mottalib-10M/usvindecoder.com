@@ -1,71 +1,71 @@
 {
 "source": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
 "fields": "https://static.nhtsa.gov/odi/ffdd/rcl/RCL.txt",
-"retrieved_at": "2026-10-26",
-"file_date": "2026-10-26",
-"latestCampaignDate": "20261021",
+"retrieved_at": "2026-12-10",
+"file_date": "2026-12-10",
+"latestCampaignDate": "20261204",
 "byYear": {
 "2016": 919,
 "2017": 808,
 "2018": 911,
-"2019": 878,
+"2019": 877,
 "2020": 778,
 "2021": 986,
 "2022": 930,
 "2023": 893,
 "2024": 949,
 "2025": 891,
-"2026": 671
+"2026": 776
 },
 "unitsByYear": {
 "2016": 50196715,
 "2017": 30699538,
 "2018": 30096804,
-"2019": 38569027,
+"2019": 38568686,
 "2020": 31242116,
 "2021": 29317252,
 "2022": 31166390,
 "2023": 34798990,
-"2024": 29366359,
+"2024": 29366370,
 "2025": 29303936,
-"2026": 33683259
+"2026": 37831404
 },
 "componentsAll": [
 [
 "Equipment",
-1661
+1682
 ],
 [
 "Electrical System",
-1568
+1588
 ],
 [
 "Structure",
-797
+802
 ],
 [
 "Air Bags",
-662
+666
 ],
 [
 "Exterior Lighting",
-541
+547
 ],
 [
 "Power Train",
-536
+542
 ],
 [
 "Steering",
-526
+535
 ],
 [
 "Suspension",
-485
+490
 ],
 [
 "Service Brakes, Hydraulic",
-421
+425
 ],
 [
 "Seat Belts",
@@ -73,11 +73,11 @@
 ],
 [
 "Seats",
-350
+353
 ],
 [
 "Engine And Engine Cooling",
-324
+332
 ]
 ],
 "brands": {
@@ -126,8 +126,8 @@
 "units": 12632844
 },
 "2026": {
-"campaigns": 77,
-"units": 14190407
+"campaigns": 87,
+"units": 15008290
 }
 },
 "campaigns10": 572,
@@ -140,7 +140,7 @@
 ],
 [
 "Electrical System",
-85
+88
 ],
 [
 "Back Over Prevention",
@@ -152,258 +152,254 @@
 ],
 [
 "Visibility",
-41
+42
 ],
 [
 "Exterior Lighting",
-40
-],
-[
-"Service Brakes, Hydraulic",
-38
+41
 ],
 [
 "Structure",
+39
+],
+[
+"Service Brakes, Hydraulic",
 38
 ]
 ],
 "dnd": 18,
 "po": 3,
 "initiatedBy": {
-"nhtsa": 89,
-"manufacturer": 560
+"manufacturer": 570,
+"nhtsa": 89
 },
 "topModels": [
 [
 "F-150",
-73
+74
 ],
 [
 "EXPLORER",
-69
+72
 ],
 [
 "BRONCO",
-50
+51
 ],
 [
 "F-350 SD",
-49
+50
 ],
 [
 "F-250 SD",
-47
+48
+],
+[
+"ESCAPE",
+45
 ],
 [
 "MAVERICK",
 45
 ],
 [
-"ESCAPE",
-43
-],
-[
 "F-450 SD",
-38
+39
 ]
 ],
 "recent": [
 {
-"id": "26V655000",
-"date": "2026-10-06",
-"units": 2276,
-"component": "Seats",
+"id": "26V782000",
+"date": "2026-11-24",
+"units": 704152,
+"component": "Engine And Engine Cooling",
 "components": [
-"Seats"
+"Engine And Engine Cooling"
 ],
 "models": [
-"2025-2027 Ford F-150"
+"2021-2024 Ford BRONCO SPORT",
+"2020-2022 Ford ESCAPE"
 ],
 "more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2025-2027 F-150 vehicles. The front seats may have been improperly secured to the vehicle.",
-"consequence": "An improperly secured seat may not adequately restrain the seat occupant, increasing the risk of injury during a crash.",
-"fix": "Dealers will inspect and tighten, or replace the front seat bolts as necessary, free of charge. Owner notification letters were mailed October 16, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S74.…",
+"summary": "Ford Motor Company (Ford) is recalling certain 2020–2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the vehicle cabin, especially when the vehicle sits idling.",
+"consequence": "A carbon monoxide leak inside the cabin increases the risk of injury or death from carbon monoxide poisoning.",
+"fix": "The remedy is currently under development. Interim letters, notifying owners of the safety risk, are expected to be mailed December 11, 2026. Additional letters will be sent once the remedy is available, anticipated in August 2027. Owners may contact Ford…",
 "dnd": false,
 "po": false,
 "by": "MFR"
 },
 {
-"id": "26V653000",
-"date": "2026-10-06",
-"units": 102159,
+"id": "26V781000",
+"date": "2026-11-24",
+"units": 56384,
+"component": "Engine And Engine Cooling",
+"components": [
+"Engine And Engine Cooling"
+],
+"models": [
+"2020-2027 Ford EXPLORER",
+"2023-2027 Ford TRANSIT"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.",
+"consequence": "Engine oil leaking onto hot engine surfaces can increase the risk of an engine underhood fire. Additionally, a broken connecting rod can cause a loss of drive power, increasing the risk of a crash.",
+"fix": "For 2025-2027 model year vehicles, dealers will update the powertrain control module (PCM) software and replace the engine long block, if necessary, free of charge. For 2020-2024 model year vehicles, the remedy is currently under development, and dealers will…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V777000",
+"date": "2026-11-24",
+"units": 1130,
 "component": "Electrical System",
 "components": [
 "Electrical System"
 ],
 "models": [
-"2026 Ford F-150",
-"2025-2026 Ford F-250 SD",
-"2025-2026 Ford F-350 SD",
-"2025-2026 Ford F-450 SD",
-"2025-2026 Ford F-550 SD",
-"2025-2026 Ford F-600 SD"
+"2019 Ford MUSTANG"
 ],
-"more": 1,
-"summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 F-250 SD, F-350 SD, F-450 SD, F-550 SD, F-600, 2026 F-150, and F-750 SD vehicles. The analog cluster’s tachometer and speedometer may become stuck or move erratically, providing inaccurate readings to the driver. As such, these vehicles fail to comply with the…",
-"consequence": "A speedometer that fails to display accurate vehicle speed can increase the risk of a crash.",
-"fix": "Dealers will replace the instrument cluster modules, free of charge. Interim letters, notifying owners of the safety risk, are expected to be mailed in October 26, 2026. Additional letters will be sent once the remedy is available, anticipated in December…",
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2019 Mustang, Lincoln Nautilus, and Lincoln Navigator vehicles. The instrument panel cluster (IPC) display may become blank.",
+"consequence": "A blank instrument cluster that fails to display critical safety information, such as vehicle speed or safety system warnings, increases the risk of a crash.",
+"fix": "Dealers will reprogram the instrument panel cluster (IPC) software, free of charge. Owner notification letters are expected to be mailed December 23, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S85.…",
 "dnd": false,
 "po": false,
 "by": "MFR"
 },
 {
-"id": "26V650000",
-"date": "2026-10-06",
-"units": 506,
-"component": "Back Over Prevention",
-"components": [
-"Back Over Prevention"
-],
-"models": [
-"2015 Ford TRANSIT CONNECT"
-],
-"more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2015 Transit Connect vehicles that were previously remedied under NHTSA recall number 25V572. The rearview camera may display a distorted, inverted, intermittent, or blank image when the vehicle is in reverse.",
-"consequence": "A rearview camera that displays an inverted, distorted, intermittent, or blank image can reduce the driver’s view behind the vehicle, increasing the risk of a crash.",
-"fix": "Dealers will replace the rearview camera as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed in October 14, 2026. Additional letters will be sent once the remedy is available, anticipated in December 2027. Owners…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V606000",
-"date": "2026-09-22",
-"units": 41748,
-"component": "Exterior Lighting",
-"components": [
-"Exterior Lighting"
-],
-"models": [
-"2025-2027 Ford EXPEDITION",
-"2026 Ford F-250 SD",
-"2026 Ford F-350 SD",
-"2026 Ford F-450 SD",
-"2026 Ford F-550 SD"
-],
-"more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2025-2027 Expedition, 2026 F-250 SD, F-350 SD, F-450 SD, and F-550 SD vehicles. The headlight assemblies may contain a contaminated LED chip, which can result in a loss of daytime running lights, parking lights, high beams or low beams. As such, these vehicles fail to…",
-"consequence": "A loss of exterior lighting can reduce visibility, increasing the risk of a crash.",
-"fix": "Dealers will inspect and replace the headlight assemblies, as necessary, free of charge. Owner notification letters are expected to be mailed October 26, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C43.…",
-"dnd": false,
-"po": false,
-"by": "ODI"
-},
-{
-"id": "26V605000",
-"date": "2026-09-22",
-"units": 11405,
-"component": "Back Over Prevention",
-"components": [
-"Back Over Prevention",
-"Equipment"
-],
-"models": [
-"2026 Ford RANGER"
-],
-"more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2026 Ranger vehicles equipped with a 10.1-inch center stack screen. The screen may lose power and fail to display the rearview camera image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
-"consequence": "A rearview camera image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.",
-"fix": "The remedy is currently under development. Interim letters notifying owners of the safety risk were mailed October 7, 2026. Additional letters will be sent when the remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V582000",
-"date": "2026-09-09",
-"units": 86,
-"component": "Electrical System",
-"components": [
-"Electrical System"
-],
-"models": [
-"2023-2025 Ford MUSTANG MACH E"
-],
-"more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2023-2025 Mustang Mache E vehicles that received a new Battery Energy Control Module (BECM) during a prior repair. The battery energy control module software may cause an incorrect state of charge to display in the vehicle, or lead to an increased risk of a high voltage…",
-"consequence": "An inaccurate state-of-charge reading can lead to an unexpected loss of drive power, increasing the risk of crash. Additionally, a high voltage battery fire increases the risk of injury.",
-"fix": "Dealers will update the BECM software, free of charge. Interim letters, notifying owners of the safety risk, were mailed September 18, 2026. Additional letters will be sent once the remedy is available, anticipated in December 2026. Owners may contact Ford…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V581000",
-"date": "2026-09-09",
-"units": 7,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2026 Ford EXPLORER"
-],
-"more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2026 Explorer vehicles. The active vent on the passenger side may not open as intended, preventing the air bag from deploying properly.",
-"consequence": "An air bag that does not deploy as intended increases the risk of injury in a crash.",
-"fix": "Dealers will replace the passenger air bag module, free of charge. Owner notification letters were mailed September 16, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S65. Vehicle Identification Numbers…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V580000",
-"date": "2026-09-09",
-"units": 2711,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2026 Ford BRONCO"
-],
-"more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2026 Bronco vehicles. The mounting bracket on the right-hand-side side curtain air bag may have a metal burr that can tear the air bag during deployment.",
-"consequence": "A torn air bag may fail to properly restrain an occupant during a crash, increasing the risk of injury.",
-"fix": "Dealers will increase the space between the bracket and air bag to remove the contact condition, free of charge. Owner notification letters were October 16, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V579000",
-"date": "2026-09-09",
-"units": 1945,
-"component": "Seat Belts",
-"components": [
-"Seat Belts"
-],
-"models": [
-"2026-2027 Ford TRANSIT"
-],
-"more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 Transit vehicles. The wireless seat belt reminder system (SBR) within the rear seat belt buckles may malfunction and fail to show a change in buckle status.",
-"consequence": "A faulty seat belt status indicator may fail to alert occupants to an unfastened seat belt, increasing the risk of injury.",
-"fix": "Dealers will inspect the rear seat belts and replace the wireless seat belt buckles, as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed October 12, 2026. Additional letters will be sent once the remedy is…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V578000",
-"date": "2026-09-09",
-"units": 223472,
+"id": "26V776000",
+"date": "2026-11-24",
+"units": 6,
 "component": "Fuel System, Gasoline",
 "components": [
 "Fuel System, Gasoline"
 ],
 "models": [
-"2023-2027 Ford F-150"
+"2025-2026 Ford BRONCO SPORT",
+"2025-2026 Ford ESCAPE"
 ],
 "more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2023-2027 F-150 vehicles. The fuel tank may be improperly secured and leak fuel, or detach from the vehicle while driving.",
-"consequence": "A detached tank can create a road hazard, increasing the risk of a crash. In addition, a fuel leak can cause an engine stall or increase the risk of a fire.",
-"fix": "Dealers will inspect and replace the fuel tank straps, as necessary, free of charge. Owner notification letters were mailed September 21, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S69. Vehicle…",
+"summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.",
+"consequence": "A fuel leak in the presence of an ignition source, such as hot engine components, can increase the risk of a fire.",
+"fix": "Dealers will replace the high-pressure fuel pump (HPFP) and cam cover, free of charge. Owner notification letters are expected to be mailed December 10, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S83.…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V774000",
+"date": "2026-11-24",
+"units": 15356,
+"component": "Exterior Lighting",
+"components": [
+"Exterior Lighting"
+],
+"models": [
+"2026-2027 Ford EXPLORER"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer vehicles. The left-side low beam headlight may become inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+"consequence": "An inoperative low beam may reduce the driver's visibility or make the vehicle less visible to other drivers, increasing the risk of a crash.",
+"fix": "Dealers will replace the left-side headlight assembly, free of charge. Interim letters, notifying owners of the safety risk, are expected to be mailed December 14, 2026. Additional letters will be sent once the remedy is available. Owners may contact Ford…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V727000",
+"date": "2026-11-02",
+"units": 60956,
+"component": "Electrical System",
+"components": [
+"Electrical System"
+],
+"models": [
+"2026 Ford TRANSIT"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026 Transit vehicles. A software error in the body control module C (BCMC) may cause the module to freeze, shutting off certain features such as interior lighting and trailer lights. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle…",
+"consequence": "A loss of lighting can reduce trailer visibility to other drivers, increasing the risk of a crash.",
+"fix": "The body control module C (BCMC) software will be updated by a dealer, or through an over-the-air (OTA) update, free of charge. Owner notification letters were mailed November 16, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V726000",
+"date": "2026-11-02",
+"units": 33578,
+"component": "Interior Lighting",
+"components": [
+"Interior Lighting"
+],
+"models": [
+"2026-2027 Ford EXPLORER"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer Police Interceptor vehicles. A phantom \"Global On\" command in the overhead console may illuminate the map lights and prevent them from being turned off. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety…",
+"consequence": "Overhead map lights that illuminate unintentionally and cannot be turned off may distract the driver or cause interior glare, increasing the risk of a crash.",
+"fix": "Dealers will replace the overhead console on vehicles built prior to July 9, 2026, and inspect the overhead console for an \"SW2\" marking on vehicles built after July 9, 2026, replacing it as necessary, free of charge. Interim letters, notifying owners of the…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V725000",
+"date": "2026-11-02",
+"units": 330,
+"component": "Visibility",
+"components": [
+"Visibility"
+],
+"models": [
+"2026 Ford BRONCO"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026 Bronco vehicles. A wiper arm nut on the driver-side may loosen, causing the windshield wipers to detach.",
+"consequence": "A loss of driver-side wiper function can reduce driver visibility in certain weather conditions, increasing the risk of a crash.",
+"fix": "Dealers will inspect the wipers, tighten the wiper arm nut, and replace the wiper arms as necessary, free of charge. Owner notification letters were mailed November 17, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V724000",
+"date": "2026-11-02",
+"units": 8650,
+"component": "Electrical System",
+"components": [
+"Electrical System"
+],
+"models": [
+"2022 Ford MAVERICK HYBRID"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2022 Maverick Hybrid vehicles. The 12V positive battery cable terminal may become loose or detach, which can cause a loss of electrical systems (including power steering assist, power brake assist, and exterior lighting) or a loss of drive power.",
+"consequence": "A loss of drive power, power brake assist, power steering assist, or exterior lighting can increase the risk of a crash.",
+"fix": "Dealers will replace the 12V battery cable, free of charge. Owner notification letters were mailed November 16, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S81. Vehicle Identification Numbers (VINs)…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V689000",
+"date": "2026-10-20",
+"units": 30123,
+"component": "Structure",
+"components": [
+"Structure"
+],
+"models": [
+"2026-2027 Ford F-150",
+"2026 Ford F-250 SD",
+"2026 Ford F-350 SD",
+"2026 Ford F-450 SD"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 F-150, 2026 F-250 SD, F-350 SD, and F-450 SD vehicles. The left-side tailgate cable may fail under certain heavy load conditions.",
+"consequence": "Tailgate cable failure may allow the tailgate to drop onto the rear bumper, increasing the risk of injury.",
+"fix": "Dealers will replace the left-side tailgate cable, free of charge. Interim letters, notifying owners of the safety risk, are expected to be mailed December 14, 2026. Additional letters will be sent once the remedy is available, anticipated in January 2027.…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -1188,8 +1184,8 @@
 "units": 1156858
 },
 "2026": {
-"campaigns": 19,
-"units": 718681
+"campaigns": 22,
+"units": 798825
 }
 },
 "campaigns10": 248,
@@ -1210,11 +1206,11 @@
 ],
 [
 "Service Brakes, Hydraulic",
-19
+20
 ],
 [
 "Steering",
-18
+19
 ],
 [
 "Power Train",
@@ -1232,7 +1228,7 @@
 "dnd": 2,
 "po": 9,
 "initiatedBy": {
-"manufacturer": 240,
+"manufacturer": 243,
 "nhtsa": 27
 },
 "topModels": [
@@ -1258,7 +1254,7 @@
 ],
 [
 "TRAVERSE",
-11
+12
 ],
 [
 "EQUINOX",
@@ -1270,6 +1266,63 @@
 ]
 ],
 "recent": [
+{
+"id": "26V718000",
+"date": "2026-10-29",
+"units": 12760,
+"component": "Steering",
+"components": [
+"Steering"
+],
+"models": [
+"2025-2026 Chevrolet EXPRESS"
+],
+"more": 0,
+"summary": "General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened.",
+"consequence": "A loose nut that separates from the steering gear assembly while driving can cause a loss of steering control, increasing the risk of a crash.",
+"fix": "Dealers will inspect the serial number and replace the steering gear assembly, if necessary, free of charge. Owner notification letters were mailed November 30, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V717000",
+"date": "2026-10-29",
+"units": 67380,
+"component": "Service Brakes, Hydraulic",
+"components": [
+"Service Brakes, Hydraulic"
+],
+"models": [
+"2024-2027 Chevrolet BLAZER EV"
+],
+"more": 0,
+"summary": "General Motors, LLC (GM) is recalling certain 2023–2027 Cadillac LYRIQ, 2025–2026 model year Cadillac CELESTIQ, 2024–2027 Chevrolet Blazer EV, and 2026-2027 Cadillac VISTIQ vehicles. The brake system control module (BSCM) contains a software defect that may cause a loss of braking during certain driving conditions.",
+"consequence": "A loss of braking ability increases the risk of a crash.",
+"fix": "The BSCM software will be updated through an over-the-air (OTA) update or by a dealer, free of charge. Owner notification letters are expected to be mailed December 14, 2026. Owners may contact Cadillac customer service at 1-800-333-4223 or Chevrolet customer…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V696000",
+"date": "2026-10-21",
+"units": 4,
+"component": "Seats",
+"components": [
+"Seats"
+],
+"models": [
+"2026 Chevrolet TRAVERSE"
+],
+"more": 0,
+"summary": "General Motors, LLC (GM) is recalling certain 2026 Chevrolet Traverse, and GMC Acadia vehicles. The driver or front passenger seat may not have sufficient welds where the seat back recliner pivot mechanism attaches to a bracket on the seat frame.",
+"consequence": "Seats with insufficient welds may not restrain an occupant as intended in a crash, increasing the risk of injury.",
+"fix": "Dealers will replace the driver or front passenger seat back frames, free of charge. Owner notification letters were mailed November 27, 2026. Owners may contact GMC customer service at 1-800-462-8782, or Chevrolet customer service at 1-800-222-1020. GM's…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V611000",
 "date": "2026-09-24",
@@ -1286,7 +1339,7 @@
 "more": 0,
 "summary": "General Motors, LLC (GM) is recalling certain 2016 Chevrolet Silverado 2500/3500, GMC Sierra 2500/3500 vehicles, and 2016-2017 Chevrolet Silverado 1500 and GMC Sierra 1500 vehicles. The left-side or right-side roof rail air bag (RRAB) inflator end cap may detach from the inflator or the inflator sidewall may rupture.",
 "consequence": "A detached end cap or inflator rupture can allow compressed gas to escape and project the end cap or fragments of the inflator into the vehicle, increasing the risk of injury.",
-"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters are expected to be mailed November 9, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this…",
+"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters were mailed October 21, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -1306,7 +1359,7 @@
 "more": 0,
 "summary": "General Motors, LLC is recalling certain 2024-2025 Buick Envista, 2024-2026 Buick Encore GX, Chevrolet Trailblazer, and 2025 Chevrolet Trax vehicles. The rearview camera screen may display a distorted or blank image.",
 "consequence": "A rearview image that does not display correctly reduces the driver's view behind the vehicle, increasing the risk of a crash.",
-"fix": "Dealers will inspect and replace the rearview camera, if necessary, free of charge. Letters informing owners of the safety risk were mailed September 17, 2026. Another letter will be mailed once the parts are available. Owners may contact Chevrolet customer…",
+"fix": "Dealers will inspect and replace the rearview camera, if necessary, free of charge. Owner notification letters were mailed September 30, 2026. Owners may contact Chevrolet customer service at 1-800-222-1020 or Buick customer service at 1-800-521-7300. GM's…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -1404,69 +1457,6 @@
 "consequence": "Inaccurate gear selection may result in unexpected vehicle movement, increasing the risk of a crash.",
 "fix": "Until the remedy is performed, owners are advised to visually verify the shift position indicator each time a gear is selected and always use the parking brake when the vehicle is parked. Dealers will replace the transmission control on the steering column…",
 "dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V325000",
-"date": "2026-05-21",
-"units": 4315,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2018 Chevrolet SILVERADO 1500",
-"2019 Chevrolet SILVERADO 2500",
-"2019 Chevrolet SILVERADO 3500"
-],
-"more": 0,
-"summary": "General Motors, LLC (GM) is recalling certain 2018 Chevrolet Silverado 1500, GMC Sierra 1500, 2019 Chevrolet Silverado 2500, Silverado 3500, GMC Sierra 2500, and Sierra 3500 vehicles. The left-side or right-side roof rail air bag (RRAB) inflator end cap may detach from the inflator or the inflator sidewall may rupture.",
-"consequence": "A detached end cap or inflator rupture can allow compressed gas to escape and project the end cap or fragments of the inflator into the vehicle, increasing the risk of injury.",
-"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters were mailed June 24, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is N262557310.…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V304000",
-"date": "2026-05-14",
-"units": 2457,
-"component": "Wheels",
-"components": [
-"Wheels"
-],
-"models": [
-"2025-2026 Chevrolet SUBURBAN 1500",
-"2025-2026 Chevrolet TAHOE"
-],
-"more": 0,
-"summary": "General Motors, LLC is recalling certain 2025–2026 Cadillac Escalade, Escalade ESV, Chevrolet Suburban 1500, Tahoe, GMC Yukon, and Yukon XL vehicles with 24-inch wheels. Incorrect bolts may have been installed on the left and right front wheel hubs, which can result in the bolts loosening or deforming over time.",
-"consequence": "A bolt that loosens or breaks during vehicle operation can result in loss of vehicle control, increasing the risk of a crash.",
-"fix": "Dealers will replace the front left and right wheel hub bolts, free of charge. Owner notification letters were mailed June 18, 2026. Owners may contact GMC customer service at 1-800-462-8782, Chevrolet customer service at 1-800-222-1020 or Cadillac customer…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V289000",
-"date": "2026-05-07",
-"units": 66,
-"component": "Power Train",
-"components": [
-"Power Train"
-],
-"models": [
-"2026 Chevrolet SILVERADO 1500",
-"2015, 2017-2020 Chevrolet SUBURBAN",
-"2026 Chevrolet SUBURBAN 1500",
-"2016-2017, 2019, 2026 Chevrolet TAHOE"
-],
-"more": 0,
-"summary": "General Motors, LLC (GM) is recalling certain 2026 Cadillac Escalade and Escalade ESV, Chevrolet Silverado 1500, Suburban, and Tahoe, and GMC Sierra 1500, Yukon, and Yukon XL vehicles with four-wheel (4WD) or all-wheel drive (AWD), and certain 2015-2020 Suburban, Escalade, Escalade ESV, Yukon, Yukon XL, and Tahoe…",
-"consequence": "Front or rear wheel lockup increases the risk of a crash.",
-"fix": "Owners are advised not to drive their vehicle until the remedy is completed. Dealers will inspect and, if necessary, replace the transfer case assembly, free of charge. Owner notification letters were mailed May 18, 2026. Owners may contact GMC customer…",
-"dnd": true,
 "po": false,
 "by": "MFR"
 }
@@ -1717,8 +1707,8 @@
 "units": 3424035
 },
 "2026": {
-"campaigns": 22,
-"units": 2013423
+"campaigns": 25,
+"units": 2618309
 }
 },
 "campaigns10": 178,
@@ -1727,7 +1717,7 @@
 "components": [
 [
 "Air Bags",
-37
+38
 ],
 [
 "Electrical System",
@@ -1761,13 +1751,13 @@
 "dnd": 2,
 "po": 1,
 "initiatedBy": {
-"manufacturer": 182,
+"manufacturer": 185,
 "nhtsa": 18
 },
 "topModels": [
 [
 "TUNDRA",
-25
+27
 ],
 [
 "TUNDRA HYBRID",
@@ -1786,19 +1776,79 @@
 10
 ],
 [
-"CAMRY HYBRID",
+"4RUNNER",
 9
 ],
 [
-"4RUNNER",
-8
+"SIENNA HYBRID",
+9
 ],
 [
-"SIENNA HYBRID",
-8
+"CAMRY HYBRID",
+9
 ]
 ],
 "recent": [
+{
+"id": "26V750000",
+"date": "2026-11-12",
+"units": 62490,
+"component": "Engine And Engine Cooling",
+"components": [
+"Engine And Engine Cooling"
+],
+"models": [
+"2022-2023, 2025-2026 Toyota TUNDRA"
+],
+"more": 0,
+"summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.",
+"consequence": "A loss of drive power increases the risk of a crash.",
+"fix": "Dealers will inspect and replace the camshaft as necessary, free of charge. Owner notification letters are expected to be mailed beginning December 28, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V748000",
+"date": "2026-11-12",
+"units": 314029,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2016-2017 Toyota 4RUNNER",
+"2003-2008 Toyota COROLLA",
+"2005-2007 Toyota SEQUOIA",
+"2005-2006 Toyota TUNDRA"
+],
+"more": 0,
+"summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2002-2010 Lexus SC430, 2011 IS250, 2017 GX460, 2003-2008 Toyota Corolla, 2005-2006 Tundra, 2005-2007 Sequoia, and 2016-2017 4Runner vehicles equipped with certain Takata front passenger air bag inflators installed as original equipment or as…",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+"fix": "Depending on the vehicle model, dealers will replace the front passenger air bag inflator or the air bag assembly, free of charge. Owner notification letters are expected to be mailed beginning December 28, 2026. Owners may contact Toyota's customer service…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V690000",
+"date": "2026-10-20",
+"units": 228367,
+"component": "Seats",
+"components": [
+"Seats"
+],
+"models": [
+"2022-2026 Toyota SIENNA HYBRID"
+],
+"more": 0,
+"summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Sienna Hybrid 7-passenger vehicles. The second-row seat backs may fail to remain secured in the event of a crash.",
+"consequence": "A seat back that is not secured may fail to properly protect an occupant during a crash, increasing the risk of injury.",
+"fix": "Dealers will update the supplemental restraint system (SRS) electronic control unit (ECU) software. For vehicles equipped with the \"Mobility as a Service\" (MaaS) package, dealers will replace the two second-row seat backs. Repairs will be performed free of…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V673000",
 "date": "2026-10-14",
@@ -1832,7 +1882,7 @@
 "more": 0,
 "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2026 RAV4 Plug-In Hybrid vehicles. The motor generator ECU may encounter an error, causing the plug-in-hybrid system to reduce power or shutdown when driven at higher speeds.",
 "consequence": "An unexpected powertrain shutdown can cause a loss of drive power, increasing the risk of a crash.",
-"fix": "Dealers will update the ECU software, free of charge. Owner notification letters are expected to be mailed starting November 22, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 26TA22.",
+"fix": "Dealers will update the ECU software, free of charge. Owner notification letters were mailed December 3, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 26TA22.",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -1852,7 +1902,7 @@
 "more": 0,
 "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2026 Lexus TX350, RX350 Hybrid, RX350, RX500 Hybrid, TX500 Hybrid, Toyota Grand Highlander, and Grand Highlander Hybrid vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of vehicle…",
 "consequence": "A loss of vehicle steering control increases the risk of a crash.",
-"fix": "Dealers will inspect and replace the front steering knuckles, as necessary, free of charge. Owner notification letters are expected to be mailed November 2, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall…",
+"fix": "Dealers will inspect and replace the front steering knuckles, as necessary, free of charge. Owner notification letters were mailed November 3, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TA19…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -1876,7 +1926,7 @@
 "more": 0,
 "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Toyota Tacoma Hybrid, 2025 Tundra Hybrid, Tundra, 2026 RAV4 Hybrid, 4Runner i-Force Max Hybrid, and 4Runner vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to…",
 "consequence": "A vehicle with an incorrect maximum capacity weight value may be overloaded, increasing the risk of a crash.",
-"fix": "Dealers will replace the load carrying capacity modification label, free of charge. Owner notification letters are expected to be mailed October 18, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is…",
+"fix": "Dealers will replace the load carrying capacity modification label, free of charge. Owner notification letters were mailed October 27, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 26TA18.",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -1935,66 +1985,6 @@
 "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2026 bZ Woodland vehicles equipped with a tow converter. An electrical short circuit may occur within the tow converter printed circuit board, which can deactivate the electronic stability control system and cause the brake lights to remain…",
 "consequence": "Driving with a disabled electronic stability control system or continuously illuminated brake lights can increase the risk of a crash.",
 "fix": "Dealers will replace the tow converter, free of charge. Owner notification letters were mailed September 30, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB15 and 26TA15.",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V511000",
-"date": "2026-08-06",
-"units": 508354,
-"component": "Electrical System",
-"components": [
-"Electrical System",
-"Exterior Lighting",
-"Seat Belts"
-],
-"models": [
-"2025-2026 Toyota CAMRY HYBRID"
-],
-"more": 0,
-"summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025-2026 Camry Hybrid vehicles. The instrument cluster display may fail during vehicle startup, deactivating the hazard lights, turn signals, seat belt warning system, and smart key reminder. As such, these vehicles fail to comply with the…",
-"consequence": "An instrument cluster that fails to display critical safety information increases the risk of a crash or injury.",
-"fix": "Dealers will update the display software, free of charge. Owner notification letters were mailed September 28, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB16 and 26TA16.",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V437000",
-"date": "2026-07-08",
-"units": 5408,
-"component": "Power Train",
-"components": [
-"Power Train"
-],
-"models": [
-"2026 Toyota GRAND HIGHLANDER",
-"2026 Toyota GRAND HIGHLANDER HYBRID"
-],
-"more": 0,
-"summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2026 Lexus TX Plug-In Hybrid, TX Hybrid, TX, Toyota Grand Highlander Hybrid, and Grand Highlander vehicles. The rear axle carriers may have been manufactured with insufficient material strength and could break.",
-"consequence": "A broken rear axle carrier can cause a sudden loss of vehicle stability and control, increasing the risk of a crash.",
-"fix": "Dealers will inspect the rear axle carrier sub-assembly code, and replace the sub-assemblies as necessary, free of charge. Owner notification letters were mailed September 8, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V433000",
-"date": "2026-07-06",
-"units": 1,
-"component": "Equipment",
-"components": [
-"Equipment"
-],
-"models": [
-"2026 Toyota TUNDRA"
-],
-"more": 0,
-"summary": "Southeast Toyota Distributors, LLC (SET) is recalling one 2026 Tundra truck. The current load carrying capacity modification label is incorrect. As such, this vehicle fails to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
-"consequence": "An incorrect load carrying capacity modification label may lead to improper loading of the vehicle, increasing the risk of a crash.",
-"fix": "SET will provide the owner with a new load carrying capacity modification label, free of charge. An owner notification letter was mailed August 6, 2026. The owner may contact SET's customer service at 1-866-405-4226. SET's number for this recall is SET26A.",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -2067,8 +2057,8 @@
 "by": "MFR"
 }
 ],
-"airbagInflator": 13,
-"airbagInflatorUnits": 6320265,
+"airbagInflator": 14,
+"airbagInflatorUnits": 6634294,
 "default": {
 "model": "RAV4",
 "name": "RAV4",
@@ -2186,8 +2176,8 @@
 "units": 909601
 },
 "2026": {
-"campaigns": 14,
-"units": 3081229
+"campaigns": 17,
+"units": 4544016
 }
 },
 "campaigns10": 163,
@@ -2196,11 +2186,11 @@
 "components": [
 [
 "Air Bags",
-32
+33
 ],
 [
 "Fuel System, Gasoline",
-24
+25
 ],
 [
 "Electrical System",
@@ -2224,19 +2214,19 @@
 ],
 [
 "Steering",
-9
+10
 ]
 ],
 "dnd": 0,
 "po": 0,
 "initiatedBy": {
-"manufacturer": 146,
-"nhtsa": 31
+"nhtsa": 32,
+"manufacturer": 148
 },
 "topModels": [
 [
 "PILOT",
-19
+20
 ],
 [
 "ODYSSEY",
@@ -2247,27 +2237,86 @@
 14
 ],
 [
-"ACCORD HYBRID",
+"PASSPORT",
 13
 ],
 [
-"PASSPORT",
+"CR-V",
+13
+],
+[
+"ACCORD",
+13
+],
+[
+"ACCORD HYBRID",
 13
 ],
 [
 "CR-V HYBRID",
 13
-],
-[
-"CR-V",
-12
-],
-[
-"ACCORD",
-12
 ]
 ],
 "recent": [
+{
+"id": "26V765000",
+"date": "2026-11-19",
+"units": 810592,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2013 Honda ACCORD",
+"2012-2013 Honda CIVIC",
+"2012-2013 Honda CR-V"
+],
+"more": 0,
+"summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to propellant degradation occurring after long-term exposure to high absolute humidity and…",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+"fix": "Dealers will replace the front driver or passenger air bag inflator, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed December 18, 2026. Additional letters will be sent once the final remedy is available. Owners…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V749000",
+"date": "2026-11-12",
+"units": 16387,
+"component": "Fuel System, Gasoline",
+"components": [
+"Fuel System, Gasoline"
+],
+"models": [
+"2004-2005 Honda S2000"
+],
+"more": 0,
+"summary": "Honda (American Honda Motor Co.) is recalling certain 2004-2005 S2000 vehicles. The fuel flange joint assembly may have been improperly manufactured, allowing the fuel line connection to loosen and separate and possibly causing a fuel leak and engine stall.",
+"consequence": "An engine stall while driving increases the risk of a crash or injury.",
+"fix": "Dealers will inspect and replace the fuel flange joint assembly, as necessary, free of charge. Owner notification letters are expected to be mailed January 4, 2027. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V721000",
+"date": "2026-10-29",
+"units": 635808,
+"component": "Steering",
+"components": [
+"Steering"
+],
+"models": [
+"2023-2025 Honda PILOT"
+],
+"more": 0,
+"summary": "Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter a failsafe mode, resulting in a loss of power steering assist.",
+"consequence": "A loss of power steering assist can increase the risk of a crash or injury.",
+"fix": "Dealers will reprogram the EPS control unit, free of charge. Owner notification letters are expected to be mailed December 14, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's numbers for this recall are KQB and TQA. Vehicle…",
+"dnd": false,
+"po": false,
+"by": "ODI"
+},
 {
 "id": "26V663000",
 "date": "2026-10-08",
@@ -2284,7 +2333,7 @@
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2026 CR-V Hybrid, Accord Hybrid, and 2025 CR-V Fuel Cell EV vehicles that were previously remedied under NHTSA recall number 26V366. When using the tire repair kit, pressure may build within the sealant bottle, causing the bottle cap to detach.",
 "consequence": "A detached bottle cap can become a projectile and strike the user or others nearby, increasing the risk of injury.",
-"fix": "Dealers will inspect and replace the tire repair kit nozzle, as necessary, free of charge. Owner notification letters are expected to be mailed November 16, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is…",
+"fix": "Dealers will inspect and replace the tire repair kit nozzle, as necessary, free of charge. Owner notification letters were mailed November 17, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is PPW. Vehicle…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -2298,13 +2347,13 @@
 "Fuel System, Gasoline"
 ],
 "models": [
-"2023-2025 Honda VT1300CX",
-"2024-2025 Honda VT750"
+"2024-2025 Honda SHADOW PHANTOM",
+"2023-2025 Honda VT1300CX FURY"
 ],
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2025 VT1300CX and 2024-2025 VT750 motorcycles. The fuel pump may malfunction due to a manufacturing defect.",
 "consequence": "Fuel pump failure can cause an engine stall, increasing the risk of a crash.",
-"fix": "Dealers will replace the fuel pump, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed November 27, 2026. Additional letters will be sent once the final remedy is available, anticipated in January 2027. Owners may…",
+"fix": "Dealers will replace the fuel pump, free of charge. Owner notification letters were mailed November 30, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's numbers for this recall are KU9, KV0, and KV1. Vehicle Identification Numbers…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -2318,8 +2367,8 @@
 "Steering"
 ],
 "models": [
-"2017-2023, 2025-2026 Honda CMX300",
-"2017-2018, 2020-2023, 2025 Honda CMX500"
+"2017-2023, 2025-2026 Honda REBEL 300",
+"2017-2018, 2020-2023, 2025 Honda REBEL 500"
 ],
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2017-2023, 2025 CMX500, 2017-2023, 2025-2026 CMX300, and 2025 Honda SCL500 motorcycles. The handlebar lock screw may loosen and detach.",
@@ -2385,7 +2434,7 @@
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2026 CR-V Hybrid, Accord Hybrid, and 2025-2026 CR-V Fuel Cell EV vehicles. When using the tire repair kit, pressure may build within the sealant bottle, causing the bottle cap to detach.",
 "consequence": "A detached bottle cap can become a projectile and strike the user or others nearby, increasing the risk of injury.",
-"fix": "Dealers will replace the tire repair kit nozzle or sealant bottle, free of charge. Interim letters notifying owners of the safety risk were mailed July 27, 2026. Additional letters will be sent once the final remedy is available, anticipated in Fall 2026.…",
+"fix": "Dealers will replace the tire repair kit nozzle or sealant bottle, free of charge. Owner letters were mailed November 11, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is DOV. Vehicle Identification…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -2407,72 +2456,10 @@
 "more": 0,
 "summary": "American Honda Motor Company (Honda) is recalling certain 2016-2022 Honda Pilot, 2017-2023 Ridgeline, 2019-2023 Passport, and 2014-2020 Acura MDX vehicles that were sold in Connecticut, Delaware, District of Columbia, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New…",
 "consequence": "Failure of rear suspension components, such as the rear control arm, can cause a loss of vehicle handling and control, increasing the risk of a crash or injury.",
-"fix": "Dealers will inspect the rear subframe and install a rear subframe reinforcement kit and, as necessary, repair or replace the rear subframe components, free of charge. Interim letters notifying owners of the safety risk were mailed July 27, 2026. Additional…",
+"fix": "Dealers will inspect the rear subframe and install a rear subframe reinforcement kit and, as necessary, repair or replace the rear subframe components, free of charge. Owner letters were mailed November 5, 2026. Owners may contact Honda's customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR"
-},
-{
-"id": "26V332000",
-"date": "2026-05-21",
-"units": 98892,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2016-2022 Honda ACCORD",
-"2017-2022 Honda ACCORD HYBRID",
-"2016-2022 Honda CIVIC",
-"2017-2021 Honda CIVIC HATCHBACK",
-"2017-2018, 2021 Honda CIVIC TYPE R",
-"2017-2022 Honda CR-V"
-],
-"more": 8,
-"summary": "Honda (American Honda Motor Co.) is recalling certain 2018-2021, 2023 Acura TLX, 2019-2024 RDX, 2017-2020, 2022-2026 MDX, 2017-2021, 2023, 2025 Honda Ridgeline, 2017-2022 Pilot, 2019-2021 Passport, 2018-2026 Odyssey, 2019-2022 Insight, 2019-2021 HR-V, 2018-2020 Fit, 2020-2022 CR-V Hybrid, 2017-2022 CR-V, 2017-2018…",
-"consequence": "Air bags that deploy unintentionally during a crash increase the risk of injury.",
-"fix": "Dealers will replace the seat weight sensors, free of charge. Owner notification letters were mailed July 7, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are BOL, WO9, OOA, WOM, XOH, NOC, POD, BOE, UOF…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V306000",
-"date": "2026-05-14",
-"units": 59887,
-"component": "Back Over Prevention",
-"components": [
-"Back Over Prevention"
-],
-"models": [
-"2024-2025 Honda PROLOGUE"
-],
-"more": 0,
-"summary": "American Honda Motor Company (Honda) is recalling certain 2024-2025 Honda Prologue and 2024 Acura ZDX vehicles. The rearview camera screen may display a distorted or blank image.",
-"consequence": "A rearview image that does not display correctly reduces the driver's view behind the vehicle, increasing the risk of a crash or injury.",
-"fix": "Dealers will replace the rearview camera, free of charge. Interim letters, notifying owners of the safety risk, were mailed July 7, 2026. Additional letters will be sent once the remedy is available, anticipated in late 2026. Owners may contact Honda's…",
-"dnd": false,
-"po": false,
-"by": "ODI"
-},
-{
-"id": "26V227000",
-"date": "2026-04-09",
-"units": 440830,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2018-2022 Honda ODYSSEY"
-],
-"more": 0,
-"summary": "Honda (American Honda Motor Co.) is recalling certain 2018-2022 Odyssey vehicles. A software programming error can cause the side and side curtain air bags to deploy unexpectedly.",
-"consequence": "Air bags that deploy unexpectedly can increase the risk of injury.",
-"fix": "Dealers will reprogram the supplemental restraint system (SRS) electronic control unit (ECU) software or replace the ECU, as necessary, free of charge. Owner notification letters were mailed May 27, 2026. Owners may contact Honda's customer service at…",
-"dnd": false,
-"po": false,
-"by": "ODI"
 }
 ],
 "largest": [
@@ -2549,8 +2536,8 @@
 "by": "ODI"
 }
 ],
-"airbagInflator": 23,
-"airbagInflatorUnits": 15313372,
+"airbagInflator": 24,
+"airbagInflatorUnits": 16123964,
 "default": {
 "model": "CR-V",
 "name": "CR-V",
@@ -2750,11 +2737,11 @@
 18
 ],
 [
-"Service Brakes, Hydraulic",
+"Fuel System, Gasoline",
 11
 ],
 [
-"Fuel System, Gasoline",
+"Service Brakes, Hydraulic",
 11
 ],
 [
@@ -2786,11 +2773,11 @@
 23
 ],
 [
-"FRONTIER",
+"SENTRA",
 14
 ],
 [
-"SENTRA",
+"FRONTIER",
 14
 ],
 [
@@ -2867,7 +2854,7 @@
 "more": 0,
 "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2026 LEAF vehicles. The outer rear seat belt automatic locking retractors (ALR) may deactivate early, which can prevent a child restraint system (CRS) from securing properly. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle…",
 "consequence": "An improperly secured child restraint system may not restrain an occupant as intended, increasing the risk of injury during a crash.",
-"fix": "Dealers will replace the rear outboard seat belt assemblies, free of charge. Interim letters, notifying owners of the safety risk, were mailed July 28, 2026. Additional letters will be sent once the remedy is available, anticipated October 28, 2026. Owners…",
+"fix": "Dealers will replace the rear outboard seat belt assemblies, free of charge. Owner letters were mailed November 6, 2026. Owners may contact Nissan's customer service at 800-647-7261. Nissan's number for this recall is R26A7. Vehicle Identification Numbers…",
 "dnd": false,
 "po": false,
 "by": "OVSC"
@@ -3152,8 +3139,8 @@
 "units": 1054386
 },
 "2026": {
-"campaigns": 19,
-"units": 3611479
+"campaigns": 20,
+"units": 3693021
 }
 },
 "campaigns10": 162,
@@ -3185,18 +3172,18 @@
 13
 ],
 [
-"Steering",
+"Engine And Engine Cooling",
 10
 ],
 [
-"Engine And Engine Cooling",
-9
+"Steering",
+10
 ]
 ],
 "dnd": 3,
 "po": 4,
 "initiatedBy": {
-"manufacturer": 161,
+"manufacturer": 162,
 "nhtsa": 20
 },
 "topModels": [
@@ -3234,6 +3221,25 @@
 ]
 ],
 "recent": [
+{
+"id": "26V772000",
+"date": "2026-11-24",
+"units": 81541,
+"component": "Engine And Engine Cooling",
+"components": [
+"Engine And Engine Cooling"
+],
+"models": [
+"2023-2027 Jeep COMPASS"
+],
+"more": 0,
+"summary": "Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire failure.",
+"consequence": "Unexpected tire failure can lead to a loss of vehicle control and increase the risk of a crash.",
+"fix": "Dealers will update the engine control module software, free of charge. Owner notification letters are expected to be mailed January 21, 2027. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is B4D. Vehicle…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V584000",
 "date": "2026-09-10",
@@ -3304,7 +3310,7 @@
 {
 "id": "26V531000",
 "date": "2026-08-13",
-"units": 844027,
+"units": 844028,
 "component": "Back Over Prevention",
 "components": [
 "Back Over Prevention"
@@ -3428,26 +3434,6 @@
 "dnd": false,
 "po": true,
 "by": "ODI"
-},
-{
-"id": "26V328000",
-"date": "2026-05-21",
-"units": 419035,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2022-2026 Jeep GRAND CHEROKEE",
-"2023-2025 Jeep GRAND CHEROKEE L"
-],
-"more": 0,
-"summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2026 Jeep Grand Cherokee and 2023-2025 Jeep Grand Cherokee L vehicles. A software error in the occupant restraint controller module may cause the delayed deployment of the side air bags during a crash. As such, these vehicles fail to comply with the requirements of…",
-"consequence": "Delayed air bag deployment during a crash increases the risk of injury.",
-"fix": "Dealers will update the occupant restraint controller module software, free of charge. Some owner notification letters are expected to be mailed June 18, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is…",
-"dnd": false,
-"po": false,
-"by": "MFR"
 }
 ],
 "largest": [
@@ -4051,8 +4037,8 @@
 "units": 905973
 },
 "2026": {
-"campaigns": 15,
-"units": 3198295
+"campaigns": 17,
+"units": 3281227
 }
 },
 "campaigns10": 147,
@@ -4081,27 +4067,27 @@
 ],
 [
 "Service Brakes, Hydraulic",
-12
+13
 ],
 [
 "Exterior Lighting",
-11
+12
 ],
 [
 "Electronic Stability Control (Esc)",
-9
+10
 ]
 ],
 "dnd": 2,
 "po": 2,
 "initiatedBy": {
-"manufacturer": 151,
+"manufacturer": 153,
 "nhtsa": 11
 },
 "topModels": [
 [
 "1500",
-45
+46
 ],
 [
 "2500",
@@ -4121,7 +4107,7 @@
 ],
 [
 "PROMASTER",
-17
+18
 ],
 [
 "PROMASTER CITY",
@@ -4133,6 +4119,46 @@
 ]
 ],
 "recent": [
+{
+"id": "26V773000",
+"date": "2026-11-24",
+"units": 88,
+"component": "Engine And Engine Cooling",
+"components": [
+"Engine And Engine Cooling"
+],
+"models": [
+"2023-2025 Ram PROMASTER"
+],
+"more": 0,
+"summary": "Chrysler (FCA US, LLC) is recalling certain 2023-2025 Ram ProMaster vehicles. The engine cooling fan bearing may fail and overheat.",
+"consequence": "Engine cooling fans that overheat can increase the risk of a fire.",
+"fix": "Dealers will replace the cooling fan module and fuse. In addition, dealers will provide an owner's manual addendum and label for the power distribution center. Repairs will be performed free of charge. Owner notification letters are expected to be mailed…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V756000",
+"date": "2026-11-19",
+"units": 82843,
+"component": "Electronic Stability Control (Esc)",
+"components": [
+"Electronic Stability Control (Esc)",
+"Exterior Lighting",
+"Service Brakes, Hydraulic"
+],
+"models": [
+"2022-2024 Ram 1500"
+],
+"more": 0,
+"summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Ram 1500 Classic pickup trucks. The anti-lock brake (ABS) module software may misread inputs from the brake pedal and pedal sensor, which can result in improper brake light illumination, unintentional vehicle movement, or a loss of driver assist features, such as…",
+"consequence": "Improper brake light illumination, unintentional vehicle movement, and a loss of driver assist features, such as electronic stability control, AutoPark, and forward collision warning, can increase the risk of a crash.",
+"fix": "Dealers will update the ABS module software, free of charge. Owner notification letters are expected to be mailed January 14, 2027. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is A9D. Vehicle Identification…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V651000",
 "date": "2026-10-06",
@@ -4185,7 +4211,7 @@
 "more": 0,
 "summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Ram 1500 vehicles. A connector for the driver and front passenger side air bags may not be secured properly, which can cause the air bags not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard…",
 "consequence": "A side air bag that does not deploy as intended increases the risk of injury in a crash.",
-"fix": "Dealers will inspect and repair the sensor connections, as necessary, free of charge. Owner notification letters are expected to be mailed October 27, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is…",
+"fix": "Dealers will inspect and repair the sensor connections, as necessary, free of charge. Owner notification letters were mailed October 27, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 94D. Vehicle…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -4205,7 +4231,7 @@
 "more": 0,
 "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2026 Ram 1500 Promaster, Ram 2500 Promaster, Ram 3500 Promaster, and 2024-2026 Ram 3500 Electric (EV) vehicles. Water may enter the electric power steering wiring harness, which can disable power steering assist.",
 "consequence": "A loss of power steering assist can increase the risk of a crash.",
-"fix": "Dealers will inspect and replace the wiring harness and electronic power steering gear, as necessary, free of charge. Interim notification letters, notifying owners of the safety risk, are expected to be mailed November 17, 2026. Additional letters will be…",
+"fix": "Dealers will inspect, repair and replace the wiring harness and electronic power steering gear, as necessary, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed November 17, 2026. Additional letters will be sent…",
 "dnd": false,
 "po": false,
 "by": "ODI"
@@ -4232,7 +4258,7 @@
 {
 "id": "26V531000",
 "date": "2026-08-13",
-"units": 844027,
+"units": 844028,
 "component": "Back Over Prevention",
 "components": [
 "Back Over Prevention"
@@ -4285,45 +4311,6 @@
 "summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Ram 1500 vehicles. The headlight wiring may cause the parking lights and daytime running lights to flicker on and off, or fail. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices…",
 "consequence": "Parking lights and daytime running lights that fail to illuminate properly reduce the vehicle's visibility to other drivers, increasing the risk of a crash.",
 "fix": "Dealers will inspect and replace the headlight assemblies, as necessary, free of charge. Owner notification letters were mailed September 17, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 62D. Vehicle…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V357000",
-"date": "2026-06-02",
-"units": 15,
-"component": "Seat Belts",
-"components": [
-"Seat Belts"
-],
-"models": [
-"2026 Ram PROMASTER"
-],
-"more": 0,
-"summary": "Braun Corporation (Braun) is recalling certain 2026 Ram ProMaster vehicles equipped with Q'Straint's One-Combo Belt, with part number TX11258-BA. The wheelchair seat belts may have incompatible connectors and fail to properly restrain occupants.",
-"consequence": "Improperly restrained occupants have an increased risk of injury during a crash.",
-"fix": "Dealers will replace the seat belt, free of charge. Owners may contact Braun's customer service at 1-800-488-0359.",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V327000",
-"date": "2026-05-21",
-"units": 16,
-"component": "Back Over Prevention",
-"components": [
-"Back Over Prevention"
-],
-"models": [
-"2024 Ram 1500",
-"2024 Ram 2500"
-],
-"more": 0,
-"summary": "Chrysler (FCA US, LLC) is recalling certain 2019 and 2023 Chrysler Pacifica, 2024 Ram 1500, Ram 2500, and 2024-2025 Jeep Wrangler vehicles. Contamination in the central vision processing module or improper programming may cause the rearview camera image not to display. As such, these vehicles fail to comply with the…",
-"consequence": "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.",
-"fix": "Dealers will update the central vision processing module software or replace the module, as necessary, free of charge. Owner notification letters are expected to be mailed beginning July 16, 2026. Owners may contact Chrysler customer service at 800-853-1403.…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -4404,6 +4391,27 @@
 "name": "Ram 1500",
 "year": 2022,
 "rows": [
+{
+"id": "26V756000",
+"date": "2026-11-19",
+"units": 82843,
+"component": "Electronic Stability Control (Esc)",
+"components": [
+"Electronic Stability Control (Esc)",
+"Exterior Lighting",
+"Service Brakes, Hydraulic"
+],
+"models": [
+"2022-2024 Ram 1500"
+],
+"more": 0,
+"summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Ram 1500 Classic pickup trucks. The anti-lock brake (ABS) module software may misread inputs from the brake pedal and pedal sensor, which can result in improper brake light illumination, unintentional vehicle movement, or a loss of driver assist features, such as…",
+"consequence": "Improper brake light illumination, unintentional vehicle movement, and a loss of driver assist features, such as electronic stability control, AutoPark, and forward collision warning, can increase the risk of a crash.",
+"fix": "Dealers will update the ABS module software, free of charge. Owner notification letters are expected to be mailed January 14, 2027. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is A9D. Vehicle Identification…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V495000",
 "date": "2026-07-30",
@@ -4774,8 +4782,8 @@
 "units": 672879
 },
 "2026": {
-"campaigns": 15,
-"units": 102283
+"campaigns": 17,
+"units": 115047
 }
 },
 "campaigns10": 142,
@@ -4799,11 +4807,11 @@
 13
 ],
 [
-"Power Train",
+"Tires",
 12
 ],
 [
-"Tires",
+"Power Train",
 12
 ],
 [
@@ -4812,13 +4820,13 @@
 ],
 [
 "Steering",
-8
+9
 ]
 ],
 "dnd": 2,
 "po": 2,
 "initiatedBy": {
-"manufacturer": 139,
+"manufacturer": 141,
 "nhtsa": 18
 },
 "topModels": [
@@ -4831,11 +4839,11 @@
 25
 ],
 [
-"YUKON XL",
+"SIERRA 2500",
 22
 ],
 [
-"SIERRA 2500",
+"YUKON XL",
 22
 ],
 [
@@ -4844,18 +4852,56 @@
 ],
 [
 "ACADIA",
-14
+15
+],
+[
+"SAVANA",
+10
 ],
 [
 "CANYON",
 10
-],
-[
-"SAVANA",
-9
 ]
 ],
 "recent": [
+{
+"id": "26V718000",
+"date": "2026-10-29",
+"units": 12760,
+"component": "Steering",
+"components": [
+"Steering"
+],
+"models": [
+"2025-2026 GMC SAVANA"
+],
+"more": 0,
+"summary": "General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened.",
+"consequence": "A loose nut that separates from the steering gear assembly while driving can cause a loss of steering control, increasing the risk of a crash.",
+"fix": "Dealers will inspect the serial number and replace the steering gear assembly, if necessary, free of charge. Owner notification letters were mailed November 30, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V696000",
+"date": "2026-10-21",
+"units": 4,
+"component": "Seats",
+"components": [
+"Seats"
+],
+"models": [
+"2026 GMC ACADIA"
+],
+"more": 0,
+"summary": "General Motors, LLC (GM) is recalling certain 2026 Chevrolet Traverse, and GMC Acadia vehicles. The driver or front passenger seat may not have sufficient welds where the seat back recliner pivot mechanism attaches to a bracket on the seat frame.",
+"consequence": "Seats with insufficient welds may not restrain an occupant as intended in a crash, increasing the risk of injury.",
+"fix": "Dealers will replace the driver or front passenger seat back frames, free of charge. Owner notification letters were mailed November 27, 2026. Owners may contact GMC customer service at 1-800-462-8782, or Chevrolet customer service at 1-800-222-1020. GM's…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V611000",
 "date": "2026-09-24",
@@ -4872,7 +4918,7 @@
 "more": 0,
 "summary": "General Motors, LLC (GM) is recalling certain 2016 Chevrolet Silverado 2500/3500, GMC Sierra 2500/3500 vehicles, and 2016-2017 Chevrolet Silverado 1500 and GMC Sierra 1500 vehicles. The left-side or right-side roof rail air bag (RRAB) inflator end cap may detach from the inflator or the inflator sidewall may rupture.",
 "consequence": "A detached end cap or inflator rupture can allow compressed gas to escape and project the end cap or fragments of the inflator into the vehicle, increasing the risk of injury.",
-"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters are expected to be mailed November 9, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this…",
+"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters were mailed October 21, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -5011,48 +5057,6 @@
 "summary": "General Motors, LLC is recalling certain 2025–2026 Cadillac Escalade, Escalade ESV, Chevrolet Suburban 1500, Tahoe, GMC Yukon, and Yukon XL vehicles with 24-inch wheels. Incorrect bolts may have been installed on the left and right front wheel hubs, which can result in the bolts loosening or deforming over time.",
 "consequence": "A bolt that loosens or breaks during vehicle operation can result in loss of vehicle control, increasing the risk of a crash.",
 "fix": "Dealers will replace the front left and right wheel hub bolts, free of charge. Owner notification letters were mailed June 18, 2026. Owners may contact GMC customer service at 1-800-462-8782, Chevrolet customer service at 1-800-222-1020 or Cadillac customer…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V289000",
-"date": "2026-05-07",
-"units": 66,
-"component": "Power Train",
-"components": [
-"Power Train"
-],
-"models": [
-"2026 GMC SIERRA 1500",
-"2019-2020, 2026 GMC YUKON",
-"2018-2019, 2026 GMC YUKON XL"
-],
-"more": 0,
-"summary": "General Motors, LLC (GM) is recalling certain 2026 Cadillac Escalade and Escalade ESV, Chevrolet Silverado 1500, Suburban, and Tahoe, and GMC Sierra 1500, Yukon, and Yukon XL vehicles with four-wheel (4WD) or all-wheel drive (AWD), and certain 2015-2020 Suburban, Escalade, Escalade ESV, Yukon, Yukon XL, and Tahoe…",
-"consequence": "Front or rear wheel lockup increases the risk of a crash.",
-"fix": "Owners are advised not to drive their vehicle until the remedy is completed. Dealers will inspect and, if necessary, replace the transfer case assembly, free of charge. Owner notification letters were mailed May 18, 2026. Owners may contact GMC customer…",
-"dnd": true,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V166000",
-"date": "2026-03-19",
-"units": 2819,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2018 GMC SIERRA 1500",
-"2019 GMC SIERRA 2500",
-"2019 GMC SIERRA 3500"
-],
-"more": 0,
-"summary": "General Motors, LLC (GM) is recalling certain 2018 Chevrolet Silverado 1500, GMC Sierra 1500, 2019 Chevrolet Silverado 2500, Silverado 3500, GMC Sierra 2500, and Sierra 3500 Crew Cab vehicles. The left or right-side roof rail air bag (RRAB) inflator end cap may detach from the inflator or the inflator sidewall may…",
-"consequence": "A detached end cap or inflator rupture can allow compressed gas to escape and project the end cap or fragments of the inflator into the vehicle, increasing the risk of injury.",
-"fix": "Dealers will replace the left and right-side RRAB modules, free of charge. Owner notification letters were mailed April 16, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -5283,8 +5287,8 @@
 "units": 1031188
 },
 "2026": {
-"campaigns": 19,
-"units": 1745472
+"campaigns": 20,
+"units": 1783373
 }
 },
 "campaigns10": 150,
@@ -5297,7 +5301,7 @@
 ],
 [
 "Air Bags",
-18
+19
 ],
 [
 "Seat Belts",
@@ -5308,11 +5312,11 @@
 17
 ],
 [
-"Steering",
+"Power Train",
 8
 ],
 [
-"Power Train",
+"Steering",
 8
 ],
 [
@@ -5327,7 +5331,7 @@
 "dnd": 0,
 "po": 21,
 "initiatedBy": {
-"manufacturer": 143,
+"manufacturer": 144,
 "nhtsa": 26
 },
 "topModels": [
@@ -5336,11 +5340,11 @@
 20
 ],
 [
-"ELANTRA",
+"TUCSON",
 17
 ],
 [
-"TUCSON",
+"ELANTRA",
 17
 ],
 [
@@ -5366,6 +5370,26 @@
 ],
 "recent": [
 {
+"id": "26V728000",
+"date": "2026-11-02",
+"units": 37901,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2019-2023 Hyundai KONA ELECTRIC",
+"2019-2022 Hyundai VELOSTER N"
+],
+"more": 0,
+"summary": "Hyundai Motor America (Hyundai) is recalling certain 2019-2022 Veloster N, 2019-2023 Kona Electric vehicles. A software error in the air bag control unit (ACU) may improperly deactivate the air bag system and seat belt pretensioners.",
+"consequence": "Air bags and seat belt pretensioners that do not activate in a crash increases the risk of injury.",
+"fix": "Dealers will update the ACU software, free of charge. Owner notification letters are expected to be mailed January 1, 2027. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 311. Vehicle Identification Numbers…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
 "id": "26V693000",
 "date": "2026-10-20",
 "units": 17,
@@ -5382,7 +5406,7 @@
 "more": 0,
 "summary": "Hyundai Motor America (Hyundai) is recalling certain 2026 Venue, Elantra N, Elantra Hybrid, and Elantra vehicles. The wheel lug nuts may loosen and allow the wheel to detach.",
 "consequence": "Wheel detachment can cause a loss of vehicle control or create a road hazard, increasing the risk of a crash or injury.",
-"fix": "Dealers will inspect and tighten the wheel assembly lug nuts, and replace the hub bearing assembly, as necessary, free of charge. Owner notification letters are expected to be mailed December 19, 2026. Owners may contact Hyundai customer service at…",
+"fix": "Dealers will replace the hub bearing assemblies and reinstall the wheels, free of charge. Owner notification letters are expected to be mailed December 19, 2026. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -5402,7 +5426,7 @@
 "more": 0,
 "summary": "Hyundai Motor America (Hyundai) is recalling certain 2026 Tucson Hybrid and Elantra vehicles. The front strut assembly fasteners may not be tightened properly, which can result in a loss of vehicle steering control.",
 "consequence": "A loss of vehicle steering control increases the risk of a crash.",
-"fix": "Dealers will inspect and replace the front strut assembly fasteners and perform a wheel alignment, as necessary, free of charge. Owner notification letters are expected to be mailed December 19, 2026. Owners may contact Hyundai customer service at…",
+"fix": "Dealers will inspect and tighten the front strut assembly fasteners and perform a wheel alignment, as necessary, free of charge. Owner notification letters are expected to be mailed December 19, 2026. Owners may contact Hyundai customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -5543,25 +5567,6 @@
 "summary": "Hyundai Motor America (Hyundai) is recalling certain 2025 Ioniq 5 and 2026 Ioniq 9 vehicles. The fasteners for the rear suspension may loosen and detach, which can result in a loss of vehicle control.",
 "consequence": "A loss of vehicle control increases the risk of a crash.",
 "fix": "Dealers will inspect and replace the rear suspension fasteners and perform a rear vehicle alignment, as necessary, free of charge. Owner notification letters are expected to be mailed July 17, 2026. Owners may contact Hyundai customer service at…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V308000",
-"date": "2026-05-14",
-"units": 54337,
-"component": "Electrical System",
-"components": [
-"Electrical System"
-],
-"models": [
-"2024-2026 Hyundai ELANTRA HYBRID"
-],
-"more": 0,
-"summary": "Hyundai Motor America (Hyundai) is recalling certain 2024-2026 Elantra Hybrid vehicles. The hybrid power control unit (HPCU) assembly may overheat.",
-"consequence": "Overheating in the HPCU increases the risk of a fire.",
-"fix": "Dealers will update the HPCU software, free of charge. Owner notification letters were mailed July 3, 2026. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 301. Vehicle Identification Numbers (VINs) involved…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -5811,11 +5816,11 @@
 10
 ],
 [
-"FORTE",
+"K5",
 9
 ],
 [
-"K5",
+"FORTE",
 9
 ],
 [
@@ -6395,7 +6400,7 @@
 "more": 0,
 "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2026 Crosstrek Hybrid, 2025-2026 Forester Hybrid, Forester, and 2019-2026 Ascent vehicles. These vehicles were manufactured with an incorrect Gross Axle Weight Rating (GAWR) on the certification label. As such, these vehicles fail to comply with the requirements of…",
 "consequence": "An incorrect GAWR label may lead to an overloaded vehicle, increasing the risk of a crash.",
-"fix": "Subaru will mail a new certification label to owners, free of charge. Owners may also choose to have a dealer install the new label, free of charge. Letters informing owners of the safety risk were mailed August 27, 2026. Additional letters will be mailed…",
+"fix": "Subaru will mail a new certification label to owners, free of charge. Owners may also choose to have a dealer install the new label, free of charge. Owner notification letters were mailed November 30, 2026. Owners may contact Subaru customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -6824,7 +6829,7 @@
 "more": 0,
 "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y and 2024 Model 3 vehicles. The vehicles were originally built for a foreign market and do not have knee air bags, may not be equipped with certain interior safety countermeasures, and may not have been tested for bumper impact resistance procedures. As such, these…",
 "consequence": "A noncompliant vehicle may have reduced occupant protections, increasing the risk of injury during a crash.",
-"fix": "Tesla will repurchase noncompliant vehicles currently registered in the United States, free of charge. Owner notification letters are expected to be mailed September 5, 2026. Owners may contact Tesla customer service at 1-877-798-3752 or…",
+"fix": "Tesla will repurchase noncompliant vehicles currently registered in the United States, free of charge. Owner notification letters were mailed September 4, 2026. Owners may contact Tesla customer service at 1-877-798-3752 or resolutions@tesla.com. Tesla's…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -7530,8 +7535,8 @@
 "units": 581068
 },
 "2026": {
-"campaigns": 4,
-"units": 987653
+"campaigns": 6,
+"units": 1000999
 }
 },
 "campaigns10": 92,
@@ -7563,24 +7568,24 @@
 6
 ],
 [
-"Structure",
+"Visibility",
 4
 ],
 [
-"Visibility",
+"Structure",
 4
 ]
 ],
 "dnd": 4,
 "po": 1,
 "initiatedBy": {
-"manufacturer": 80,
+"manufacturer": 82,
 "nhtsa": 16
 },
 "topModels": [
 [
 "DURANGO",
-13
+15
 ],
 [
 "CHARGER",
@@ -7603,19 +7608,57 @@
 2
 ],
 [
-"RAM 4500",
+"RAM 3500",
 1
 ],
 [
-"RAM 3500",
+"RAM 4500",
 1
 ]
 ],
 "recent": [
 {
+"id": "26V760000",
+"date": "2026-11-19",
+"units": 15,
+"component": "Engine",
+"components": [
+"Engine"
+],
+"models": [
+"2026 Dodge DURANGO"
+],
+"more": 0,
+"summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Dodge Durango vehicles. The vehicles were manufactured with an incorrect powertrain that may cause a loss of drive power.",
+"consequence": "A loss of drive power increases the risk of a crash.",
+"fix": "Dealers will replace the engine and catalytic converters, free of charge. Owner notification letters are expected to be mailed December 15, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is B3D. Vehicle…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V701000",
+"date": "2026-10-22",
+"units": 13330,
+"component": "Exterior Lighting",
+"components": [
+"Exterior Lighting"
+],
+"models": [
+"2026 Dodge DURANGO"
+],
+"more": 0,
+"summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Dodge Durango vehicles. The terminals in the tail light wiring harness may be damaged and cause the tail lights to fail. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and…",
+"consequence": "Tail lights that fail to illuminate properly reduce the vehicle's visibility to other drivers, increasing the risk of a crash.",
+"fix": "Dealers will inspect and replace the tail light assemblies, as necessary, free of charge. Owner notification letters are expected to be mailed December 3, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
 "id": "26V531000",
 "date": "2026-08-13",
-"units": 844027,
+"units": 844028,
 "component": "Back Over Prevention",
 "components": [
 "Back Over Prevention"
@@ -7760,45 +7803,6 @@
 "summary": "Chrysler (FCA US, LLC) is recalling certain 2024-2025 Dodge Charger and Jeep Wagoneer S electric vehicles. An incorrectly installed spring may cause the loss of the park function when the vehicle’s gear selector is placed in the park (P) position, which can result in a vehicle rollaway. As such, these vehicles fail to…",
 "consequence": "A vehicle rollaway increases the risk of a crash.",
 "fix": "Dealers will replace the electric drive module, free of charge. Owner notification letters were mailed September 25, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 63C. Vehicle Identification Numbers…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "25V552000",
-"date": "2025-08-26",
-"units": 219577,
-"component": "Back Over Prevention",
-"components": [
-"Back Over Prevention"
-],
-"models": [
-"2019-2020 Dodge JOURNEY"
-],
-"more": 0,
-"summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2021 Ram ProMaster and 2019-2020 Dodge Journey vehicles. Cracks in the microprocessor may cause the vehicle's rearview camera image not to display properly. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS)…",
-"consequence": "A rearview image that does not display properly reduces the driver's view behind the vehicle, increasing the risk of a crash.",
-"fix": "Dealers will replace the rearview camera, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed beginning September 30, 2025. A second notice will be sent once the final remedy is available, anticipated July 2026.…",
-"dnd": false,
-"po": false,
-"by": "ODI"
-},
-{
-"id": "25V389000",
-"date": "2025-06-12",
-"units": 8390,
-"component": "Back Over Prevention",
-"components": [
-"Back Over Prevention",
-"Forward Collision Avoidance"
-],
-"models": [
-"2024-2025 Dodge CHARGER EV"
-],
-"more": 0,
-"summary": "Chrysler (FCA US, LLC) is recalling certain 2024-2025 Dodge Charger vehicles. The amplifier may be missing software, which can prevent the amplifier from emitting exterior sound, including pedestrian warnings. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number…",
-"consequence": "A vehicle that does not emit sound may fail to alert pedestrians of a moving vehicle, increasing the risk of a crash or injury.",
-"fix": "Dealers will inspect and update the amplifier software, as necessary free of charge. Owner notification letters were mailed June 26, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 44C.",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -8068,8 +8072,8 @@
 "units": 509190
 },
 "2026": {
-"campaigns": 12,
-"units": 243335
+"campaigns": 17,
+"units": 966869
 }
 },
 "campaigns10": 264,
@@ -8077,20 +8081,20 @@
 "peakYear": 2019,
 "components": [
 [
+"Electrical System",
+58
+],
+[
 "Air Bags",
 57
 ],
 [
-"Electrical System",
-55
+"Engine And Engine Cooling",
+20
 ],
 [
 "Power Train",
 20
-],
-[
-"Engine And Engine Cooling",
-18
 ],
 [
 "Structure",
@@ -8101,28 +8105,28 @@
 15
 ],
 [
-"Steering",
+"Seat Belts",
 13
 ],
 [
-"Seat Belts",
+"Steering",
 13
 ]
 ],
 "dnd": 14,
-"po": 3,
+"po": 4,
 "initiatedBy": {
-"nhtsa": 20,
-"manufacturer": 256
+"nhtsa": 21,
+"manufacturer": 260
 },
 "topModels": [
 [
 "X5",
-31
+32
 ],
 [
 "X3",
-29
+30
 ],
 [
 "X7",
@@ -8130,26 +8134,138 @@
 ],
 [
 "X4",
-16
+17
 ],
 [
 "X6",
 16
 ],
 [
-"330I",
-13
-],
-[
 "530I",
 13
 ],
 [
+"330I",
+13
+],
+[
 "X1",
-12
+13
 ]
 ],
 "recent": [
+{
+"id": "26V775000",
+"date": "2026-11-24",
+"units": 3,
+"component": "Engine And Engine Cooling",
+"components": [
+"Engine And Engine Cooling"
+],
+"models": [
+"2027 BMW M3 COMPETITION",
+"2027 BMW M4 COMPETITION"
+],
+"more": 0,
+"summary": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil.",
+"consequence": "An oil leak increases the risk of a fire.",
+"fix": "Dealers will replace the turbocharger, free of charge. Owner notification letters are expected to be mailed January 15, 2027. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs) involved in this recall will be…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V757000",
+"date": "2026-11-19",
+"units": 83,
+"component": "Visibility",
+"components": [
+"Visibility"
+],
+"models": [
+"2027 BMW 430I CONVERTIBLE",
+"2027 BMW 430I XDRIVE CONVERTIBLE",
+"2027 BMW M4 COMPETITION XDRIVE CONVERTIBLE",
+"2027 BMW M440I CONVERTIBLE",
+"2027 BMW M440I XDRIVE CONVERTIBLE"
+],
+"more": 0,
+"summary": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front passenger air bag may strike the mirror and knock it loose into the cabin.",
+"consequence": "A detached rearview mirror can strike occupants, increasing the risk of injury.",
+"fix": "Dealers will replace the windshield, free of charge. Owner notification letters are expected to be mailed January 11, 2027. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs) involved in this recall will be…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V733000",
+"date": "2026-11-04",
+"units": 720796,
+"component": "Electrical System",
+"components": [
+"Electrical System",
+"Engine And Engine Cooling"
+],
+"models": [
+"2014-2016 BMW 228I",
+"2014-2016 BMW 228XI",
+"2012-2016 BMW 328I",
+"2012-2016 BMW 328XI",
+"2014-2016 BMW 428I",
+"2014-2016 BMW 428XI"
+],
+"more": 7,
+"summary": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4 Series Convertible, 3 Series Coupe, 3 Series Sportswagon, 2015-2018 X4, and 2016-2018 X5 xDrive40e…",
+"consequence": "A short circuit increases the risk of a fire.",
+"fix": "Owners are advised to park their vehicles outside and away from structures until the recall remedy is completed. The remedy is currently under development. Owner notification letters are expected to be mailed in December 2026. Owners may contact BMW customer…",
+"dnd": false,
+"po": true,
+"by": "MFR"
+},
+{
+"id": "26V731000",
+"date": "2026-11-04",
+"units": 286,
+"component": "Electrical System",
+"components": [
+"Electrical System"
+],
+"models": [
+"2026-2027 BMW I5 EDRIVE40",
+"2026-2027 BMW I5 M60 XDRIVE",
+"2026-2027 BMW I5 XDRIVE40",
+"2027 BMW I7 XDRIVE50",
+"2027 BMW I7 XDRIVE60"
+],
+"more": 0,
+"summary": "BMW of North America, LLC (BMW) is recalling certain 2027 i7 50xDrive, i7 60xDrive, 2026-2027 i5 xDrive40, i5 eDrive40, and i5 M60 vehicles. The high voltage battery charging software may be incorrect.",
+"consequence": "Software that does not charge the battery properly can lead to electric shock, increasing the risk of injury.",
+"fix": "Dealers will update the high voltage battery charging software, free of charge. Owner notification letters are expected to be mailed December 25, 2026. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs) involved…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V695000",
+"date": "2026-10-21",
+"units": 45,
+"component": "Electrical System",
+"components": [
+"Electrical System"
+],
+"models": [
+"2018-2020 BMW 530E IPERFORMANCE",
+"2018-2020 BMW 530E XDRIVE IPERFORMANCE",
+"2018 BMW 740LE XDRIVE IPERFORMANCE"
+],
+"more": 0,
+"summary": "BMW of North America, LLC is recalling certain 2018 740Le xDrive, 2018-2020 530e iPerformance, and 2018-2020 530e xDrive vehicles. The postive battery cable on the engine starter may loosen.",
+"consequence": "A loose positive battery cable can create sparking, increasing the risk of a fire.",
+"fix": "Dealers will inspect and, if necessary, replace the engine starter, free of charge. Owner notification letters are expected to be mailed December 11, 2026. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs)…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V658000",
 "date": "2026-10-07",
@@ -8164,7 +8280,7 @@
 "more": 0,
 "summary": "BMW of North America, LLC (BMW) is recalling certain 2021-2024 R 18 motorcycles equipped with the optional reverse gear. The seal for the reverse gear control unit may deteriorate and allow moisture inside the control unit, which can result in the unit overheating.",
 "consequence": "An overheated reverse gear control unit increases the risk of a fire.",
-"fix": "Dealers will replace the reverse gear control unit, free of charge. Owner notification letters are expected to be mailed November 27, 2026. Owners may contact BMW customer service at 1-800-525-7417. Motorcycles in this recall were previously recalled under…",
+"fix": "Dealers will replace the reverse gear control unit, free of charge. A letter informing owners of the safety risk was mailed December 4, 2026. Another notice will be sent once the remedy becomes available. Owners may contact BMW customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -8172,7 +8288,7 @@
 {
 "id": "26V525000",
 "date": "2026-08-12",
-"units": 36823,
+"units": 39144,
 "component": "Power Train",
 "components": [
 "Power Train"
@@ -8191,7 +8307,7 @@
 "fix": "Dealers will inspect the connection between the driveshaft and rear axle differential, and apply adhesive or replace the driveshaft and rear axle differential, as necessary, free of charge. Owner notification letters were mailed October 8, 2026. Owners may…",
 "dnd": false,
 "po": false,
-"by": "MFR"
+"by": "ODI"
 },
 {
 "id": "26V524000",
@@ -8251,115 +8367,6 @@
 "fix": "Owners are advised to park outside and away from structures until the remedy is complete. Dealers will replace the engine starter, free of charge. Owner notification letters were mailed September 30, 2026. Owners may contact BMW customer service at…",
 "dnd": false,
 "po": true,
-"by": "MFR"
-},
-{
-"id": "26V422000",
-"date": "2026-07-01",
-"units": 428,
-"component": "Electronic Stability Control (Esc)",
-"components": [
-"Electronic Stability Control (Esc)",
-"Service Brakes, Hydraulic"
-],
-"models": [
-"2024-2025 BMW 530I",
-"2024-2025 BMW 530I XDRIVE",
-"2024-2025 BMW 540I XDRIVE",
-"2023-2025 BMW 740I",
-"2023-2025 BMW 740I XDRIVE",
-"2025 BMW 750E XDRIVE"
-],
-"more": 9,
-"summary": "BMW of North America, LLC (BMW) is recalling certain 2025 Mini Cooper S, Mini Countryman S All4, X2, 2024 Rolls-Royce Spectre, 2023-2025 i7, 7 Series, X7, 2024-2025 i5, 5 Series, 2023-2024 XM, X1, 2024-2025 X6, and X5 vehicles. The integrated brake (IB) system may malfunction and result in a loss of power brake assist…",
-"consequence": "A loss of power brake assist can extend the distance required to stop the vehicle. Additionally, malfunctioning ABS and/or DSC systems can cause a loss of vehicle control. Either of these scenarios can increase the risk…",
-"fix": "The Integrated brake system will be inspected and, if necessary, replaced, free of charge. Owner notification letters are expected to be mailed August 21, 2026. Owners may contact BMW customer service at 1-800-525-7417 or Rolls-Royce customer service at…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V305000",
-"date": "2026-05-14",
-"units": 116,
-"component": "Electrical System",
-"components": [
-"Electrical System"
-],
-"models": [
-"2017-2018 BMW C EVOLUTION"
-],
-"more": 0,
-"summary": "BMW of North America, LLC (BMW) is recalling certain 2017-2018 C Evolution motorcycles. The front wheel may splash water onto the electrical plug connection of the DC/DC converter's 12V battery ground cable lug, resulting in corrosion of the electrical contacts.",
-"consequence": "Corrosion on the electrical contacts may cause overheating, increasing the risk of a fire.",
-"fix": "Dealers will replace the cable section with the ground cable lug with a repair cable kit, free of charge. In addition, the 12V plug connector to the DC/DC converter will be checked; if contact corrosion is found to be present, additional sections of the…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V214000",
-"date": "2026-04-02",
-"units": 9160,
-"component": "Power Train",
-"components": [
-"Power Train"
-],
-"models": [
-"2017-2025 BMW K 1600 B",
-"2018-2025 BMW K 1600 GRAND AMERICA",
-"2017-2025 BMW K 1600 GT",
-"2017-2025 BMW K 1600 GTL"
-],
-"more": 0,
-"summary": "BMW of North America, LLC (BMW) is recalling certain 2017-2025 K 1600 GT, GTL, B and 2018-2025 Grand America vehicles. The seal for the reverse gear control unit may deteriorate and allow moisture inside the control unit, which can result in the unit overheating.",
-"consequence": "An overheated reverse gear control unit increases the risk of a fire.",
-"fix": "Dealers will replace the reverse gear control unit, free of charge. Letters informing owners of the safety risk were mailed May 28, 2026. A second letter will be mailed once the remedy is available. Owners may contact BMW customer service at 1-800-525-7417.…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V115000",
-"date": "2026-02-26",
-"units": 1,
-"component": "Exterior Lighting",
-"components": [
-"Exterior Lighting"
-],
-"models": [
-"2026 BMW S 1000 RR"
-],
-"more": 0,
-"summary": "BMW of North America, LLC (BMW) is recalling one 2026 S 1000 RR motorcycle. The turn signal reset button can be unintentionally activated at the same time as the turn signal, resulting in an inoperative turn signal. As such, this vehicle fails to comply with the requirements of Federal Motor Vehicle Safety Standard…",
-"consequence": "Turn signals that fail to activate as intended increase the risk of a crash.",
-"fix": "A dealer will replace the combination switch, free of charge. The motorcycle has not yet been sold and therefore no owner notification letters will be mailed. The Vehicle Identification Number (VIN) involved in this recall will be searchable on NHTSA.gov on…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V096000",
-"date": "2026-02-19",
-"units": 58713,
-"component": "Electrical System",
-"components": [
-"Electrical System"
-],
-"models": [
-"2025-2026 BMW 550E XDRIVE",
-"2024-2025 BMW 750E XDRIVE",
-"2024-2026 BMW I5 EDRIVE40",
-"2024-2025 BMW I5 M60 XDRIVE",
-"2025-2026 BMW I5 XDRIVE40",
-"2024-2025 BMW I7 EDRIVE50"
-],
-"more": 3,
-"summary": "BMW of North America, LLC (BMW) is recalling certain 2025 M5 Sportswagon, 2025-2026 M5, 2024-2025 750e xDrive, 2025-2026 550e xDrive, 2023-2025 I7, 2023-2025 7 Series, 2024-2026 i5, and 5 Series vehicles. The electrical wiring harness for the air conditioning system may become damaged during replacement of the cabin…",
-"consequence": "A damaged wiring harness can short-circuit, increasing the risk of a fire.",
-"fix": "Dealers will inspect and replace the air conditioning system’s electrical wiring harness and add a retaining strap/bracket to the harness, as necessary, free of charge. Owner notification letters were mailed April 16, 2026. Owners may contact BMW customer…",
-"dnd": false,
-"po": false,
 "by": "MFR"
 }
 ],
@@ -8515,8 +8522,8 @@
 "units": 187106
 },
 "2026": {
-"campaigns": 15,
-"units": 578213
+"campaigns": 16,
+"units": 576953
 }
 },
 "campaigns10": 457,
@@ -8537,7 +8544,7 @@
 ],
 [
 "Steering",
-34
+35
 ],
 [
 "Power Train",
@@ -8559,7 +8566,7 @@
 "dnd": 7,
 "po": 4,
 "initiatedBy": {
-"manufacturer": 453,
+"manufacturer": 454,
 "nhtsa": 19
 },
 "topModels": [
@@ -8598,9 +8605,29 @@
 ],
 "recent": [
 {
+"id": "26V791000",
+"date": "2026-11-30",
+"units": 145,
+"component": "Steering",
+"components": [
+"Steering"
+],
+"models": [
+"2027 Mercedes-Benz CLA 250+ (EV)",
+"2027 Mercedes-Benz CLA 350 4MATIC (EV)"
+],
+"more": 0,
+"summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2027 CLA 250+ (EV) and CLA 350 4MATIC (EV) vehicles. The locking pawl on the mechanically adjustable steering column may be damaged.",
+"consequence": "A damaged locking pawl can prevent the driver from adjusting the steering column height, which can increase the risk of injury in a crash.",
+"fix": "Dealers will inspect and replace the steering column, as necessary, free of charge. Owner notification letters are expected to be mailed January 29, 2027. Owners may contact MBUSA customer service at 1-800-367-6372.",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
 "id": "26V638000",
 "date": "2026-10-02",
-"units": 30064,
+"units": 28318,
 "component": "Service Brakes, Hydraulic",
 "components": [
 "Service Brakes, Hydraulic"
@@ -8612,9 +8639,9 @@
 "2023-2025 Mercedes-Benz S 580 E 4MATIC"
 ],
 "more": 0,
-"summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2022-2025 S 500 4MATIC, Maybach S 580 4MATIC, Maybach S 680 4MATIC, S 580 4MATIC, 2023-2025 S 580 E 4MATIC, and 2024-2025 AMG S 63 E Performance vehicles. The front brake hoses may rupture and leak brake fluid.",
+"summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2022-2025 S 500 4MATIC, Maybach S 580 4MATIC, Maybach S 680 4MATIC, S 580 4MATIC, and 2023-2025 S 580 E 4MATIC vehicles. The front brake hoses may rupture and leak brake fluid.",
 "consequence": "A brake fluid leak can extend the distance needed to stop the vehicle, increasing the risk of a crash.",
-"fix": "Dealers will replace the front brake hoses, free of charge. Owner notification letters are expected to be mailed November 27, 2026. Owners may contact MBUSA customer service at 1-800-367-6372. This recall expands previous NHTSA recall number 25V116. Vehicle…",
+"fix": "Dealers will replace the front brake hoses, free of charge. Interim letters, notifying owners of the safety risk, were mailed November 20, 2026. Additional letters will be sent once the remedy is available. Owners may contact MBUSA customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -8657,7 +8684,7 @@
 "more": 22,
 "summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2020-2021 CLA, 2019-2022 A-Class, 2022-2023 C-Class, 2024 CLE, 2020-2026 GLA/GLB, and 2023-2024 GLC vehicles. Please refer to MBUSA's recall report for specific model information. The micro-switch in the driver's door lock may corrode and fail to detect an open door…",
 "consequence": "A vehicle rollaway increases the risk of a crash or injury.",
-"fix": "Dealers will replace the driver's door lock, free of charge. Owner notification letters are expected to be mailed September 18, 2026. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Owners…",
+"fix": "Dealers will replace the driver's door lock, free of charge. Owner notification letters were mailed September 18, 2026. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Owners may contact…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -8786,28 +8813,6 @@
 "summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2025 G580 vehicles. The incorrect wheel bolts may have been installed during vehicle manufacturing.",
 "consequence": "Incorrect wheel bolts can allow a wheel to loosen or detach from the vehicle, increasing the risk of a crash.",
 "fix": "Dealers will replace the wheel bolts, free of charge. Owner notification letters were mailed June 24, 2026. Owners may contact MBUSA customer service at 1-800-367-6372. MBUSA's number for this recall is 2026040008. Vehicle Identification Numbers (VINs)…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V172000",
-"date": "2026-03-20",
-"units": 20,
-"component": "Seat Belts",
-"components": [
-"Seat Belts"
-],
-"models": [
-"2026 Mercedes-Benz AMG GLC43 4MATIC",
-"2026 Mercedes-Benz GLC 300",
-"2026 Mercedes-Benz GLC 300 4MATIC",
-"2026 Mercedes-Benz GLC 300 4MATIC COUPE"
-],
-"more": 0,
-"summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2026 AMG GLC43 4MATIC, GLC 300 4MATIC, GLC 300, and GLC 300 4MATIC Coupe vehicles. The center rear seat belts may have been installed without the child seat protection function and fail to lock a child restraint properly. As such, these vehicles fail to comply with…",
-"consequence": "In the event of a crash, an insufficiently restrained child has an increased risk of injury.",
-"fix": "Dealers will inspect and replace the center rear seat belt assembly as necessary, free of charge. Owner notification letters were mailed May 15, 2026. Owners may contact MBUSA customer service at 1-800-367-6372. Vehicle Identification Numbers (VINs) involved…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -9097,8 +9102,8 @@
 "units": 477636
 },
 "2026": {
-"campaigns": 10,
-"units": 545814
+"campaigns": 11,
+"units": 549728
 }
 },
 "campaigns10": 156,
@@ -9126,11 +9131,11 @@
 11
 ],
 [
-"Equipment",
+"Engine And Engine Cooling",
 9
 ],
 [
-"Engine And Engine Cooling",
+"Equipment",
 9
 ],
 [
@@ -9141,13 +9146,13 @@
 "dnd": 5,
 "po": 3,
 "initiatedBy": {
-"manufacturer": 150,
+"manufacturer": 151,
 "nhtsa": 16
 },
 "topModels": [
 [
 "ATLAS",
-29
+30
 ],
 [
 "ID.4",
@@ -9179,6 +9184,25 @@
 ]
 ],
 "recent": [
+{
+"id": "26V732000",
+"date": "2026-11-04",
+"units": 3914,
+"component": "Child Seat",
+"components": [
+"Child Seat"
+],
+"models": [
+"2027 Volkswagen ATLAS"
+],
+"more": 0,
+"summary": "Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2027 Atlas vehicles. The second-row center seat ISOFIX/LATCH child seat anchor openings may be partially obstructed by surrounding stitching, preventing a child seat from being properly secured. As such, these vehicles fail to comply with the…",
+"consequence": "A child seat that is not secured properly can increase the risk of injury during a crash.",
+"fix": "Owners are advised not to use the second-row center seat to secure a child restraint system using the ISOFIX/LATCH anchorages until the remedy is completed. Dealers will repair the seams around the child seat anchor openings, free of charge. Owner…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V630000",
 "date": "2026-09-30",
@@ -9213,7 +9237,7 @@
 "more": 0,
 "summary": "Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2018 Tiguan, 2018-2019 Atlas, and 2019-2021 Audi Q3 vehicles. One of the bolts that attaches the steering rack to the subframe may corrode and break. If this happens, the steering rack housing can break.",
 "consequence": "A broken steering rack housing can result in a loss of steering control, increasing the risk of a crash.",
-"fix": "Dealers will replace the right-side steering rack mounting bolt, free of charge. Owner notification letters are expected to be mailed November 10, 2026. Owners may contact Volkswagen customer service at 1-800-893-5298. Volkswagen's numbers for this recall are…",
+"fix": "Dealers will replace the right-side steering rack mounting bolt, free of charge. Owner notification letters were mailed November 10, 2026. Owners may contact Volkswagen customer service at 1-800-893-5298. Volkswagen's numbers for this recall are 48LG and…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -9351,25 +9375,6 @@
 "fix": "Dealers will update the high-voltage battery software, and replace the high-voltage battery, as necessary, free of charge. Owner notification letters were mailed March 18, 2026. Owners may contact Volkswagen customer service at 1-800-893-5298. Volkswagen's…",
 "dnd": false,
 "po": false,
-"by": "MFR"
-},
-{
-"id": "26V028000",
-"date": "2026-01-21",
-"units": 670,
-"component": "Electrical System",
-"components": [
-"Electrical System"
-],
-"models": [
-"2023-2024 Volkswagen ID.4"
-],
-"more": 0,
-"summary": "Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2023-2024 ID.4 vehicles. The high voltage (HV) battery cell modules may contain misaligned electrodes that can result in a battery fire.",
-"consequence": "A vehicle fire while parked or driving can increase the risk of injury.",
-"fix": "Owners are advised to park outside immediately after charging and not leave their vehicles charging indoors overnight until the recall repair is complete. Also, owners are advised not to use Level 3 DC chargers and to limit the maximum charge of the battery…",
-"dnd": false,
-"po": true,
 "by": "MFR"
 }
 ],
@@ -9664,11 +9669,11 @@
 8
 ],
 [
-"Structure",
+"Suspension",
 6
 ],
 [
-"Suspension",
+"Structure",
 6
 ],
 [
@@ -9680,7 +9685,7 @@
 5
 ],
 [
-"Steering",
+"Exterior Lighting",
 4
 ]
 ],
@@ -9720,7 +9725,7 @@
 3
 ],
 [
-"CX-9",
+"B-SERIES TRUCK",
 2
 ]
 ],
@@ -10272,7 +10277,7 @@
 },
 "2026": {
 "campaigns": 7,
-"units": 1157218
+"units": 1157219
 }
 },
 "campaigns10": 67,
@@ -10296,11 +10301,11 @@
 7
 ],
 [
-"Hybrid Propulsion System",
+"Equipment",
 6
 ],
 [
-"Equipment",
+"Hybrid Propulsion System",
 6
 ],
 [
@@ -10315,8 +10320,8 @@
 "dnd": 4,
 "po": 5,
 "initiatedBy": {
-"manufacturer": 58,
-"nhtsa": 16
+"nhtsa": 16,
+"manufacturer": 58
 },
 "topModels": [
 [
@@ -10365,7 +10370,7 @@
 {
 "id": "26V531000",
 "date": "2026-08-13",
-"units": 844027,
+"units": 844028,
 "component": "Back Over Prevention",
 "components": [
 "Back Over Prevention"
@@ -10840,10 +10845,10 @@
 "2023": 24,
 "2024": 15,
 "2025": 19,
-"2026": 8
+"2026": 9
 },
-"campaigns": 133,
-"units": 22947629,
+"campaigns": 134,
+"units": 22895859,
 "dnd": 2,
 "worstYear": 2022,
 "cleanYears": [],
@@ -10865,15 +10870,42 @@
 9
 ],
 [
-"Steering",
+"Seats",
 8
 ],
 [
-"Seats",
+"Steering",
 8
 ]
 ],
 "list": [
+{
+"id": "26V689000",
+"date": "2026-10-20",
+"units": 30123,
+"component": "Structure",
+"components": [
+"Structure"
+],
+"models": [
+"2026-2027 Ford F-150",
+"2026 Ford F-250 SD",
+"2026 Ford F-350 SD",
+"2026 Ford F-450 SD"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 F-150, 2026 F-250 SD, F-350 SD, and F-450 SD vehicles. The left-side tailgate cable may fail under certain heavy load conditions.",
+"consequence": "Tailgate cable failure may allow the tailgate to drop onto the rear bumper, increasing the risk of injury.",
+"fix": "Dealers will replace the left-side tailgate cable, free of charge. Interim letters, notifying owners of the safety risk, are expected to be mailed December 14, 2026. Additional letters will be sent once the remedy is available, anticipated in January 2027.…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2026-2027",
+"ys": [
+2026,
+2027
+]
+},
 {
 "id": "26V655000",
 "date": "2026-10-06",
@@ -10902,7 +10934,7 @@
 {
 "id": "26V653000",
 "date": "2026-10-06",
-"units": 102159,
+"units": 20266,
 "component": "Electrical System",
 "components": [
 "Electrical System"
@@ -10915,10 +10947,10 @@
 "2025-2026 Ford F-550 SD",
 "2025-2026 Ford F-600 SD"
 ],
-"more": 1,
-"summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 F-250 SD, F-350 SD, F-450 SD, F-550 SD, F-600, 2026 F-150, and F-750 SD vehicles. The analog cluster’s tachometer and speedometer may become stuck or move erratically, providing inaccurate readings to the driver. As such, these vehicles fail to comply with the…",
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 F-250 SD, F-350 SD, F-450 SD, F-550 SD, F-600, and 2026 F-150 vehicles. The analog cluster’s tachometer and speedometer may become stuck or move erratically, providing inaccurate readings to the driver. As such, these vehicles fail to comply with the…",
 "consequence": "A speedometer that fails to display accurate vehicle speed can increase the risk of a crash.",
-"fix": "Dealers will replace the instrument cluster modules, free of charge. Interim letters, notifying owners of the safety risk, are expected to be mailed in October 26, 2026. Additional letters will be sent once the remedy is available, anticipated in December…",
+"fix": "Dealers will replace the instrument cluster modules, free of charge. Interim letters, notifying owners of the safety risk,were mailed in November 30, 2026. Additional letters will be sent once the remedy is available, anticipated in December 2026. Owners may…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -11067,7 +11099,7 @@
 "more": 0,
 "summary": "Ford Motor Company (Ford) is recalling certain 2018-2021 Navigator, Expedition, 2020-2021 Explorer, Lincoln Aviator, and 2021 F-150 vehicles. The transmission park pawl may engage while the vehicle is in motion, resulting in park system damage.",
 "consequence": "Park system damage may result in a vehicle rollaway, increasing the risk of a crash.",
-"fix": "Dealers will update the powertrain control module software, and inspect and replace any damaged transmission components as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed July 10, 2026. Additional letters will be…",
+"fix": "Dealers will update the powertrain control module software, and inspect and replace any damaged transmission components as necessary, free of charge. Owner notification letters were mailed November 20, 2026. Owners may contact Ford customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -14211,16 +14243,16 @@
 "2017": 13,
 "2018": 7,
 "2019": 6,
-"2020": 34,
-"2021": 27,
-"2022": 25,
-"2023": 15,
-"2024": 10,
-"2025": 22,
-"2026": 15
+"2020": 35,
+"2021": 28,
+"2022": 26,
+"2023": 16,
+"2024": 11,
+"2025": 23,
+"2026": 18
 },
-"campaigns": 101,
-"units": 17210329,
+"campaigns": 104,
+"units": 17316079,
 "dnd": 0,
 "worstYear": 2020,
 "cleanYears": [],
@@ -14239,7 +14271,7 @@
 ],
 [
 "Engine And Engine Cooling",
-10
+11
 ],
 [
 "Suspension",
@@ -14251,6 +14283,85 @@
 ]
 ],
 "list": [
+{
+"id": "26V781000",
+"date": "2026-11-24",
+"units": 56384,
+"component": "Engine And Engine Cooling",
+"components": [
+"Engine And Engine Cooling"
+],
+"models": [
+"2020-2027 Ford EXPLORER",
+"2023-2027 Ford TRANSIT"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.",
+"consequence": "Engine oil leaking onto hot engine surfaces can increase the risk of an engine underhood fire. Additionally, a broken connecting rod can cause a loss of drive power, increasing the risk of a crash.",
+"fix": "For 2025-2027 model year vehicles, dealers will update the powertrain control module (PCM) software and replace the engine long block, if necessary, free of charge. For 2020-2024 model year vehicles, the remedy is currently under development, and dealers will…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2020-2027",
+"ys": [
+2020,
+2021,
+2022,
+2023,
+2024,
+2025,
+2026,
+2027
+]
+},
+{
+"id": "26V774000",
+"date": "2026-11-24",
+"units": 15356,
+"component": "Exterior Lighting",
+"components": [
+"Exterior Lighting"
+],
+"models": [
+"2026-2027 Ford EXPLORER"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer vehicles. The left-side low beam headlight may become inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+"consequence": "An inoperative low beam may reduce the driver's visibility or make the vehicle less visible to other drivers, increasing the risk of a crash.",
+"fix": "Dealers will replace the left-side headlight assembly, free of charge. Interim letters, notifying owners of the safety risk, are expected to be mailed December 14, 2026. Additional letters will be sent once the remedy is available. Owners may contact Ford…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2026-2027",
+"ys": [
+2026,
+2027
+]
+},
+{
+"id": "26V726000",
+"date": "2026-11-02",
+"units": 33578,
+"component": "Interior Lighting",
+"components": [
+"Interior Lighting"
+],
+"models": [
+"2026-2027 Ford EXPLORER"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer Police Interceptor vehicles. A phantom \"Global On\" command in the overhead console may illuminate the map lights and prevent them from being turned off. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety…",
+"consequence": "Overhead map lights that illuminate unintentionally and cannot be turned off may distract the driver or cause interior glare, increasing the risk of a crash.",
+"fix": "Dealers will replace the overhead console on vehicles built prior to July 9, 2026, and inspect the overhead console for an \"SW2\" marking on vehicles built after July 9, 2026, replacing it as necessary, free of charge. Interim letters, notifying owners of the…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2026-2027",
+"ys": [
+2026,
+2027
+]
+},
 {
 "id": "26V581000",
 "date": "2026-09-09",
@@ -14277,7 +14388,7 @@
 {
 "id": "26V548000",
 "date": "2026-08-25",
-"units": 10001,
+"units": 10427,
 "component": "Engine And Engine Cooling",
 "components": [
 "Engine And Engine Cooling"
@@ -14352,7 +14463,7 @@
 {
 "id": "26V451000",
 "date": "2026-07-14",
-"units": 387911,
+"units": 387917,
 "component": "Seats",
 "components": [
 "Seats"
@@ -14446,7 +14557,7 @@
 "more": 0,
 "summary": "Ford Motor Company (Ford) is recalling certain 2018-2021 Navigator, Expedition, 2020-2021 Explorer, Lincoln Aviator, and 2021 F-150 vehicles. The transmission park pawl may engage while the vehicle is in motion, resulting in park system damage.",
 "consequence": "Park system damage may result in a vehicle rollaway, increasing the risk of a crash.",
-"fix": "Dealers will update the powertrain control module software, and inspect and replace any damaged transmission components as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed July 10, 2026. Additional letters will be…",
+"fix": "Dealers will update the powertrain control module software, and inspect and replace any damaged transmission components as necessary, free of charge. Owner notification letters were mailed November 20, 2026. Owners may contact Ford customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -14495,7 +14606,7 @@
 "more": 0,
 "summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Explorer, Ranger, and Bronco vehicles. The engine may fail, which can result in a loss of drive power.",
 "consequence": "A sudden loss of drive power can increase the risk of a crash.",
-"fix": "Dealers will replace the engine long block, free of charge. Interim letters, notifying owners of the safety risk, were mailed June 5, 2026. Additional letters will be sent once the remedy is available, anticipated in November 2026. Owners may contact Ford…",
+"fix": "Dealers will replace the engine long block, free of charge. Owner notification letters were mailed October 23, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S35. Vehicle Identification Numbers (VINs)…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -14673,7 +14784,7 @@
 "2025-2026 Ford EXPLORER"
 ],
 "more": 0,
-"summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Explorer vehicles. The Dynamic Bending Light (DBL) system software may cause the passenger-side headlight to turn in the wrong direction when driving through curves in the road. As such, these vehicles fail to comply with the requirements of Federal Motor…",
+"summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Explorer vehicles. The Dynamic Bending Light (DBL) system software may cause the passenger side headlight to turn in the wrong direction when driving through curves in the road. As such, these vehicles fail to comply with the requirements of Federal Motor…",
 "consequence": "A headlight that turns incorrectly can result in increased glare to other road users, increasing the risk of a crash.",
 "fix": "The headlight control module software will be updated by a dealer, or through an over-the-air (OTA) update, free of charge. Owner notification letters were mailed March 23, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for…",
 "dnd": false,
@@ -14700,7 +14811,7 @@
 "more": 0,
 "summary": "Ford Motor Company (Ford) is recalling certain 2020-2022 Explorer, Escape, Lincoln Aviator, and Lincoln Corsair vehicles. The windshield wiper motor may fail and prevent the windshield wipers from operating properly.",
 "consequence": "Windshield wipers that fail to operate properly can reduce visibility, increasing the risk of a crash.",
-"fix": "Dealers will inspect and replace the front wiper motors as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed April 2, 2026. Additional letters will be sent once the final remedy is available, anticipated in November…",
+"fix": "Dealers will inspect and replace the front wiper motors as necessary, free of charge. Owner notification letters were mailed November 10, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S14. Vehicle…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -14852,7 +14963,7 @@
 "more": 2,
 "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Flex, 2015 Explorer, Lincoln MKT, Lincoln MKZ, 2015-2016 C-Max, Escape, Taurus, 2016 Fusion, 2018-2019 Taurus, 2019 Lincoln MKT, Fiesta, and 2020 Mustang vehicles. The rearview camera may display a distorted, intermittent, or blank image when the vehicle is in…",
 "consequence": "A rearview camera that fails to properly display an image can reduce the driver’s view behind the vehicle, increasing the risk of a crash.",
-"fix": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were…",
+"fix": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This is a phased recall. Interim letters, notifying owners of the safety risk, were mailed October 25, 2025. Owner notification letters for 2020 Mustang vehicles were mailed…",
 "dnd": false,
 "po": false,
 "by": "ODI",
@@ -15119,7 +15230,7 @@
 "more": 0,
 "summary": "Ford Motor Company (Ford) is recalling certain 2016-2017 Explorer vehicles. The driver and front passenger B-Pillar door trim may detach while driving.",
 "consequence": "Door trim that detaches while driving can create a road hazard, increasing the risk of a crash.",
-"fix": "Dealers will repair the B-pillar trim, free of charge. Interim letters, notifying owners of the safety risk, were mailed June 5, 2025. A second notice will be sent once the final remedy is available, anticipated November 2026. Owners may contact Ford customer…",
+"fix": "Dealers will repair the B-pillar trim, free of charge. Interim letters, notifying owners of the safety risk, were mailed June 5, 2025. A second notice will be sent once the final remedy is available, anticipated February 2027. Owners may contact Ford customer…",
 "dnd": false,
 "po": false,
 "by": "ODI",
@@ -16823,16 +16934,16 @@
 "2017": 4,
 "2018": 4,
 "2019": 3,
-"2020": 25,
-"2021": 21,
-"2022": 21,
+"2020": 26,
+"2021": 22,
+"2022": 22,
 "2023": 13,
 "2024": 10,
-"2025": 10,
-"2026": 3
+"2025": 11,
+"2026": 4
 },
-"campaigns": 80,
-"units": 19374607,
+"campaigns": 82,
+"units": 20078765,
 "dnd": 1,
 "worstYear": 2020,
 "cleanYears": [],
@@ -16843,7 +16954,7 @@
 ],
 [
 "Fuel System, Gasoline",
-11
+12
 ],
 [
 "Power Train",
@@ -16851,7 +16962,7 @@
 ],
 [
 "Engine And Engine Cooling",
-7
+8
 ],
 [
 "Air Bags",
@@ -16863,6 +16974,57 @@
 ]
 ],
 "list": [
+{
+"id": "26V782000",
+"date": "2026-11-24",
+"units": 704152,
+"component": "Engine And Engine Cooling",
+"components": [
+"Engine And Engine Cooling"
+],
+"models": [
+"2021-2024 Ford BRONCO SPORT",
+"2020-2022 Ford ESCAPE"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2020–2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the vehicle cabin, especially when the vehicle sits idling.",
+"consequence": "A carbon monoxide leak inside the cabin increases the risk of injury or death from carbon monoxide poisoning.",
+"fix": "The remedy is currently under development. Interim letters, notifying owners of the safety risk, are expected to be mailed December 11, 2026. Additional letters will be sent once the remedy is available, anticipated in August 2027. Owners may contact Ford…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2020-2022",
+"ys": [
+2020,
+2021,
+2022
+]
+},
+{
+"id": "26V776000",
+"date": "2026-11-24",
+"units": 6,
+"component": "Fuel System, Gasoline",
+"components": [
+"Fuel System, Gasoline"
+],
+"models": [
+"2025-2026 Ford BRONCO SPORT",
+"2025-2026 Ford ESCAPE"
+],
+"more": 0,
+"summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.",
+"consequence": "A fuel leak in the presence of an ignition source, such as hot engine components, can increase the risk of a fire.",
+"fix": "Dealers will replace the high-pressure fuel pump (HPFP) and cam cover, free of charge. Owner notification letters are expected to be mailed December 10, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S83.…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2025-2026",
+"ys": [
+2025,
+2026
+]
+},
 {
 "id": "26V374000",
 "date": "2026-06-09",
@@ -16978,7 +17140,7 @@
 "more": 0,
 "summary": "Ford Motor Company (Ford) is recalling certain 2020-2022 Explorer, Escape, Lincoln Aviator, and Lincoln Corsair vehicles. The windshield wiper motor may fail and prevent the windshield wipers from operating properly.",
 "consequence": "Windshield wipers that fail to operate properly can reduce visibility, increasing the risk of a crash.",
-"fix": "Dealers will inspect and replace the front wiper motors as necessary, free of charge. Interim letters, notifying owners of the safety risk, were mailed April 2, 2026. Additional letters will be sent once the final remedy is available, anticipated in November…",
+"fix": "Dealers will inspect and replace the front wiper motors as necessary, free of charge. Owner notification letters were mailed November 10, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S14. Vehicle…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -17191,7 +17353,7 @@
 "more": 2,
 "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Flex, 2015 Explorer, Lincoln MKT, Lincoln MKZ, 2015-2016 C-Max, Escape, Taurus, 2016 Fusion, 2018-2019 Taurus, 2019 Lincoln MKT, Fiesta, and 2020 Mustang vehicles. The rearview camera may display a distorted, intermittent, or blank image when the vehicle is in…",
 "consequence": "A rearview camera that fails to properly display an image can reduce the driver’s view behind the vehicle, increasing the risk of a crash.",
-"fix": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were…",
+"fix": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This is a phased recall. Interim letters, notifying owners of the safety risk, were mailed October 25, 2025. Owner notification letters for 2020 Mustang vehicles were mailed…",
 "dnd": false,
 "po": false,
 "by": "ODI",
@@ -18980,7 +19142,7 @@
 "more": 0,
 "summary": "General Motors, LLC (GM) is recalling certain 2016 Chevrolet Silverado 2500/3500, GMC Sierra 2500/3500 vehicles, and 2016-2017 Chevrolet Silverado 1500 and GMC Sierra 1500 vehicles. The left-side or right-side roof rail air bag (RRAB) inflator end cap may detach from the inflator or the inflator sidewall may rupture.",
 "consequence": "A detached end cap or inflator rupture can allow compressed gas to escape and project the end cap or fragments of the inflator into the vehicle, increasing the risk of injury.",
-"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters are expected to be mailed November 9, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this…",
+"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters were mailed October 21, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -21019,7 +21181,7 @@
 "more": 0,
 "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2026 RAV4 Plug-In Hybrid vehicles. The motor generator ECU may encounter an error, causing the plug-in-hybrid system to reduce power or shutdown when driven at higher speeds.",
 "consequence": "An unexpected powertrain shutdown can cause a loss of drive power, increasing the risk of a crash.",
-"fix": "Dealers will update the ECU software, free of charge. Owner notification letters are expected to be mailed starting November 22, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 26TA22.",
+"fix": "Dealers will update the ECU software, free of charge. Owner notification letters were mailed December 3, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 26TA22.",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -21047,7 +21209,7 @@
 "more": 0,
 "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Toyota Tacoma Hybrid, 2025 Tundra Hybrid, Tundra, 2026 RAV4 Hybrid, 4Runner i-Force Max Hybrid, and 4Runner vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to…",
 "consequence": "A vehicle with an incorrect maximum capacity weight value may be overloaded, increasing the risk of a crash.",
-"fix": "Dealers will replace the load carrying capacity modification label, free of charge. Owner notification letters are expected to be mailed October 18, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is…",
+"fix": "Dealers will replace the load carrying capacity modification label, free of charge. Owner notification letters were mailed October 27, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 26TA18.",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -22924,7 +23086,7 @@
 "more": 0,
 "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Toyota Tacoma Hybrid, 2025 Tundra Hybrid, Tundra, 2026 RAV4 Hybrid, 4Runner i-Force Max Hybrid, and 4Runner vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to…",
 "consequence": "A vehicle with an incorrect maximum capacity weight value may be overloaded, increasing the risk of a crash.",
-"fix": "Dealers will replace the load carrying capacity modification label, free of charge. Owner notification letters are expected to be mailed October 18, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is…",
+"fix": "Dealers will replace the load carrying capacity modification label, free of charge. Owner notification letters were mailed October 27, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 26TA18.",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -23756,8 +23918,8 @@
 "CR-V HYBRID"
 ],
 "byModelYear": {
-"2012": 3,
-"2013": 2,
+"2012": 4,
+"2013": 3,
 "2014": 1,
 "2015": 3,
 "2016": 3,
@@ -23772,8 +23934,8 @@
 "2025": 5,
 "2026": 2
 },
-"campaigns": 33,
-"units": 8930575,
+"campaigns": 34,
+"units": 9741167,
 "dnd": 0,
 "worstYear": 2020,
 "cleanYears": [],
@@ -23783,11 +23945,11 @@
 7
 ],
 [
-"Equipment",
-4
+"Air Bags",
+5
 ],
 [
-"Air Bags",
+"Equipment",
 4
 ],
 [
@@ -23805,6 +23967,32 @@
 ],
 "list": [
 {
+"id": "26V765000",
+"date": "2026-11-19",
+"units": 810592,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2013 Honda ACCORD",
+"2012-2013 Honda CIVIC",
+"2012-2013 Honda CR-V"
+],
+"more": 0,
+"summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to propellant degradation occurring after long-term exposure to high absolute humidity and…",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+"fix": "Dealers will replace the front driver or passenger air bag inflator, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed December 18, 2026. Additional letters will be sent once the final remedy is available. Owners…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2012-2013",
+"ys": [
+2012,
+2013
+]
+},
+{
 "id": "26V663000",
 "date": "2026-10-08",
 "units": 4804,
@@ -23820,7 +24008,7 @@
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2026 CR-V Hybrid, Accord Hybrid, and 2025 CR-V Fuel Cell EV vehicles that were previously remedied under NHTSA recall number 26V366. When using the tire repair kit, pressure may build within the sealant bottle, causing the bottle cap to detach.",
 "consequence": "A detached bottle cap can become a projectile and strike the user or others nearby, increasing the risk of injury.",
-"fix": "Dealers will inspect and replace the tire repair kit nozzle, as necessary, free of charge. Owner notification letters are expected to be mailed November 16, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is…",
+"fix": "Dealers will inspect and replace the tire repair kit nozzle, as necessary, free of charge. Owner notification letters were mailed November 17, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is PPW. Vehicle…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -23848,7 +24036,7 @@
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2026 CR-V Hybrid, Accord Hybrid, and 2025-2026 CR-V Fuel Cell EV vehicles. When using the tire repair kit, pressure may build within the sealant bottle, causing the bottle cap to detach.",
 "consequence": "A detached bottle cap can become a projectile and strike the user or others nearby, increasing the risk of injury.",
-"fix": "Dealers will replace the tire repair kit nozzle or sealant bottle, free of charge. Interim letters notifying owners of the safety risk were mailed July 27, 2026. Additional letters will be sent once the final remedy is available, anticipated in Fall 2026.…",
+"fix": "Dealers will replace the tire repair kit nozzle or sealant bottle, free of charge. Owner letters were mailed November 11, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is DOV. Vehicle Identification…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -24665,8 +24853,8 @@
 "CIVIC TYPE R"
 ],
 "byModelYear": {
-"2012": 4,
-"2013": 0,
+"2012": 5,
+"2013": 1,
 "2014": 2,
 "2015": 1,
 "2016": 5,
@@ -24681,13 +24869,11 @@
 "2025": 2,
 "2026": 1
 },
-"campaigns": 26,
-"units": 7773780,
+"campaigns": 27,
+"units": 8584372,
 "dnd": 0,
 "worstYear": 2017,
-"cleanYears": [
-2013
-],
+"cleanYears": [],
 "components": [
 [
 "Power Train",
@@ -24698,12 +24884,12 @@
 4
 ],
 [
-"Fuel System, Gasoline",
+"Air Bags",
 4
 ],
 [
-"Air Bags",
-3
+"Fuel System, Gasoline",
+4
 ],
 [
 "Seats",
@@ -24715,6 +24901,32 @@
 ]
 ],
 "list": [
+{
+"id": "26V765000",
+"date": "2026-11-19",
+"units": 810592,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2013 Honda ACCORD",
+"2012-2013 Honda CIVIC",
+"2012-2013 Honda CR-V"
+],
+"more": 0,
+"summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to propellant degradation occurring after long-term exposure to high absolute humidity and…",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+"fix": "Dealers will replace the front driver or passenger air bag inflator, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed December 18, 2026. Additional letters will be sent once the final remedy is available. Owners…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2012-2013",
+"ys": [
+2012,
+2013
+]
+},
 {
 "id": "26V332000",
 "date": "2026-05-21",
@@ -25396,7 +25608,7 @@
 ],
 "byModelYear": {
 "2012": 8,
-"2013": 5,
+"2013": 6,
 "2014": 5,
 "2015": 6,
 "2016": 4,
@@ -25411,15 +25623,15 @@
 "2025": 3,
 "2026": 2
 },
-"campaigns": 34,
-"units": 12845267,
+"campaigns": 35,
+"units": 13655859,
 "dnd": 0,
 "worstYear": 2023,
 "cleanYears": [],
 "components": [
 [
 "Air Bags",
-10
+11
 ],
 [
 "Fuel System, Gasoline",
@@ -25444,6 +25656,31 @@
 ],
 "list": [
 {
+"id": "26V765000",
+"date": "2026-11-19",
+"units": 810592,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2013 Honda ACCORD",
+"2012-2013 Honda CIVIC",
+"2012-2013 Honda CR-V"
+],
+"more": 0,
+"summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to propellant degradation occurring after long-term exposure to high absolute humidity and…",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+"fix": "Dealers will replace the front driver or passenger air bag inflator, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed December 18, 2026. Additional letters will be sent once the final remedy is available. Owners…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2013",
+"ys": [
+2013
+]
+},
+{
 "id": "26V663000",
 "date": "2026-10-08",
 "units": 4804,
@@ -25459,7 +25696,7 @@
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2026 CR-V Hybrid, Accord Hybrid, and 2025 CR-V Fuel Cell EV vehicles that were previously remedied under NHTSA recall number 26V366. When using the tire repair kit, pressure may build within the sealant bottle, causing the bottle cap to detach.",
 "consequence": "A detached bottle cap can become a projectile and strike the user or others nearby, increasing the risk of injury.",
-"fix": "Dealers will inspect and replace the tire repair kit nozzle, as necessary, free of charge. Owner notification letters are expected to be mailed November 16, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is…",
+"fix": "Dealers will inspect and replace the tire repair kit nozzle, as necessary, free of charge. Owner notification letters were mailed November 17, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is PPW. Vehicle…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -25487,7 +25724,7 @@
 "more": 0,
 "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2026 CR-V Hybrid, Accord Hybrid, and 2025-2026 CR-V Fuel Cell EV vehicles. When using the tire repair kit, pressure may build within the sealant bottle, causing the bottle cap to detach.",
 "consequence": "A detached bottle cap can become a projectile and strike the user or others nearby, increasing the risk of injury.",
-"fix": "Dealers will replace the tire repair kit nozzle or sealant bottle, free of charge. Interim letters notifying owners of the safety risk were mailed July 27, 2026. Additional letters will be sent once the final remedy is available, anticipated in Fall 2026.…",
+"fix": "Dealers will replace the tire repair kit nozzle or sealant bottle, free of charge. Owner letters were mailed November 11, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's number for this recall is DOV. Vehicle Identification…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -26386,14 +26623,14 @@
 "2019": 29,
 "2020": 14,
 "2021": 15,
-"2022": 16,
-"2023": 11,
-"2024": 6,
+"2022": 17,
+"2023": 12,
+"2024": 7,
 "2025": 8,
 "2026": 9
 },
-"campaigns": 96,
-"units": 22986460,
+"campaigns": 97,
+"units": 23069304,
 "dnd": 1,
 "worstYear": 2019,
 "cleanYears": [
@@ -26422,10 +26659,37 @@
 ],
 [
 "Exterior Lighting",
-6
+7
 ]
 ],
 "list": [
+{
+"id": "26V756000",
+"date": "2026-11-19",
+"units": 82843,
+"component": "Electronic Stability Control (Esc)",
+"components": [
+"Electronic Stability Control (Esc)",
+"Exterior Lighting",
+"Service Brakes, Hydraulic"
+],
+"models": [
+"2022-2024 Ram 1500"
+],
+"more": 0,
+"summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Ram 1500 Classic pickup trucks. The anti-lock brake (ABS) module software may misread inputs from the brake pedal and pedal sensor, which can result in improper brake light illumination, unintentional vehicle movement, or a loss of driver assist features, such as…",
+"consequence": "Improper brake light illumination, unintentional vehicle movement, and a loss of driver assist features, such as electronic stability control, AutoPark, and forward collision warning, can increase the risk of a crash.",
+"fix": "Dealers will update the ABS module software, free of charge. Owner notification letters are expected to be mailed January 14, 2027. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is A9D. Vehicle Identification…",
+"dnd": false,
+"po": false,
+"by": "MFR",
+"years": "2022-2024",
+"ys": [
+2022,
+2023,
+2024
+]
+},
 {
 "id": "26V623000",
 "date": "2026-09-29",
@@ -26463,7 +26727,7 @@
 "more": 0,
 "summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Ram 1500 vehicles. A connector for the driver and front passenger side air bags may not be secured properly, which can cause the air bags not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard…",
 "consequence": "A side air bag that does not deploy as intended increases the risk of injury in a crash.",
-"fix": "Dealers will inspect and repair the sensor connections, as necessary, free of charge. Owner notification letters are expected to be mailed October 27, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is…",
+"fix": "Dealers will inspect and repair the sensor connections, as necessary, free of charge. Owner notification letters were mailed October 27, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 94D. Vehicle…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -26499,7 +26763,7 @@
 {
 "id": "26V531000",
 "date": "2026-08-13",
-"units": 844027,
+"units": 844028,
 "component": "Back Over Prevention",
 "components": [
 "Back Over Prevention"
@@ -28875,7 +29139,7 @@
 "2026": 6
 },
 "campaigns": 80,
-"units": 17962515,
+"units": 17962516,
 "dnd": 0,
 "worstYear": 2022,
 "cleanYears": [],
@@ -28966,7 +29230,7 @@
 {
 "id": "26V531000",
 "date": "2026-08-13",
-"units": 844027,
+"units": 844028,
 "component": "Back Over Prevention",
 "components": [
 "Back Over Prevention"
@@ -32092,7 +32356,7 @@
 "more": 0,
 "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y and 2024 Model 3 vehicles. The vehicles were originally built for a foreign market and do not have knee air bags, may not be equipped with certain interior safety countermeasures, and may not have been tested for bumper impact resistance procedures. As such, these…",
 "consequence": "A noncompliant vehicle may have reduced occupant protections, increasing the risk of injury during a crash.",
-"fix": "Tesla will repurchase noncompliant vehicles currently registered in the United States, free of charge. Owner notification letters are expected to be mailed September 5, 2026. Owners may contact Tesla customer service at 1-877-798-3752 or…",
+"fix": "Tesla will repurchase noncompliant vehicles currently registered in the United States, free of charge. Owner notification letters were mailed September 4, 2026. Owners may contact Tesla customer service at 1-877-798-3752 or resolutions@tesla.com. Tesla's…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -33200,11 +33464,11 @@
 3
 ],
 [
-"Power Train",
+"Exterior Lighting",
 2
 ],
 [
-"Exterior Lighting",
+"Power Train",
 2
 ],
 [
@@ -33228,7 +33492,7 @@
 "more": 0,
 "summary": "Hyundai Motor America (Hyundai) is recalling certain 2026 Tucson Hybrid and Elantra vehicles. The front strut assembly fasteners may not be tightened properly, which can result in a loss of vehicle steering control.",
 "consequence": "A loss of vehicle steering control increases the risk of a crash.",
-"fix": "Dealers will inspect and replace the front strut assembly fasteners and perform a wheel alignment, as necessary, free of charge. Owner notification letters are expected to be mailed December 19, 2026. Owners may contact Hyundai customer service at…",
+"fix": "Dealers will inspect and tighten the front strut assembly fasteners and perform a wheel alignment, as necessary, free of charge. Owner notification letters are expected to be mailed December 19, 2026. Owners may contact Hyundai customer service at…",
 "dnd": false,
 "po": false,
 "by": "MFR",
@@ -33892,10 +34156,54 @@
 },
 "2026": {
 "dnd": 16,
-"po": 21
+"po": 23
 }
 },
 "recent": [
+{
+"id": "26V783000",
+"date": "2026-11-25",
+"units": 721,
+"component": "Electrical System",
+"components": [
+"Electrical System"
+],
+"models": [
+"2023-2026 Medix TYPE II AMBULANCE"
+],
+"more": 0,
+"summary": "Medix Specialty Vehicles, LLC (Medix) is recalling certain 2023-2026 Medix Ford Transit Type II ambulances. A terminal lug screw may contact a positive terminal connection and cause a short circuit.",
+"consequence": "An electrical short increases the risk of a fire.",
+"fix": "Owners are advised to park their vehicles outside and away from structures until the repair is completed. Medix will provide instructions on inspecting the vehicle, removing power to the console, and replacing the screw, free of charge. Owner notification…",
+"dnd": false,
+"po": true,
+"by": "MFR"
+},
+{
+"id": "26V733000",
+"date": "2026-11-04",
+"units": 720796,
+"component": "Electrical System",
+"components": [
+"Electrical System",
+"Engine And Engine Cooling"
+],
+"models": [
+"2014-2016 BMW 228I",
+"2014-2016 BMW 228XI",
+"2012-2016 BMW 328I",
+"2012-2016 BMW 328XI",
+"2014-2016 BMW 428I",
+"2014-2016 BMW 428XI"
+],
+"more": 7,
+"summary": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4 Series Convertible, 3 Series Coupe, 3 Series Sportswagon, 2015-2018 X4, and 2016-2018 X5 xDrive40e…",
+"consequence": "A short circuit increases the risk of a fire.",
+"fix": "Owners are advised to park their vehicles outside and away from structures until the recall remedy is completed. The remedy is currently under development. Owner notification letters are expected to be mailed in December 2026. Owners may contact BMW customer…",
+"dnd": false,
+"po": true,
+"by": "MFR"
+},
 {
 "id": "26V685000",
 "date": "2026-10-19",
@@ -33935,7 +34243,7 @@
 "more": 2,
 "summary": "Porsche Cars North America, Inc. (Porsche) is recalling certain 2024 718 Cayman GT4 RS, 911 Turbo S, 911 Turbo, 911 S/T, 911 GT3 RS, 911 GT3, 911 Carrera GTS, and 718 Spyder RS vehicles. The center lock wheel bolt may fracture and cause the wheel to detach.",
 "consequence": "Wheel detachment can result in a loss of vehicle control, increasing the risk of a crash.",
-"fix": "Owners are advised not to drive their vehicles until they have been repaired. Dealers will check the center lock wheel fastening system and replace any incorrectly manufactured parts, as necessary, free of charge. Owner notification letters are expected to be…",
+"fix": "Owners are advised not to drive their vehicles until they have been repaired. Dealers will check the center lock wheel fastening system and replace any incorrectly manufactured parts, as necessary, free of charge. Owner notification letters were mailed…",
 "dnd": true,
 "po": false,
 "by": "MFR"
@@ -33974,7 +34282,7 @@
 "more": 0,
 "summary": "Great Dane Trailers (Great Dane) is recalling certain 2027 Champion dry van trailers. The upper coupler may have an incorrect bottom plate installed. The kingpin may protrude, preventing the trailer from coupling properly.",
 "consequence": "An improperly coupled trailer may detach, increasing the risk of a crash.",
-"fix": "Owners are advised not to use their trailers until the repair is completed. Great Dane will inspect and replace the upper coupler assembly as necessary, free of charge. Owner notification letters are expected to be mailed December 4, 2026. Owners may contact…",
+"fix": "Owners are advised not to use their trailers until the repair is completed. Great Dane will inspect and replace the upper coupler assembly as necessary, free of charge. Owner notification letters were mailed November 10, 2026. Owners may contact Great Dane's…",
 "dnd": true,
 "po": false,
 "by": "MFR"
@@ -34091,7 +34399,7 @@
 "more": 0,
 "summary": "International Motors, LLC (International) is recalling certain 2021, 2023-2027 MV, and 2026-2027 HV vehicles. The battery interconnect cable may contact the auxiliary stud and hold down bracket, causing a short circuit.",
 "consequence": "A short circuit increases the risk of a fire.",
-"fix": "Dealers will install plastic saddles onto the positive interconnect cable, install wind laces and a J-bolt between each battery, free of charge. Interim letters notifying owners of the safety risk were mailed September 8, 2026. Owners will receive another…",
+"fix": "Dealers will install plastic saddles onto the positive interconnect cable, install wind laces and a J-bolt between each battery, free of charge. Owner notification letters were mailed October 26, 2026. Owners may contact International customer service at…",
 "dnd": false,
 "po": true,
 "by": "MFR"
@@ -34156,52 +34464,14 @@
 "dnd": false,
 "po": true,
 "by": "MFR"
-},
-{
-"id": "26V430000",
-"date": "2026-07-02",
-"units": 462869,
-"component": "Seats",
-"components": [
-"Seats"
-],
-"models": [
-"2020-2024 Kia TELLURIDE"
-],
-"more": 0,
-"summary": "Kia America, Inc. (Kia) is recalling certain 2020-2024 Telluride vehicles. The front power seat motor may overheat due to a stuck power seat slide knob or an improper recall 24V407 repair, which can result in a fire while parked or driving.",
-"consequence": "A fire increases the risk of injury.",
-"fix": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will install an electronic fuse assembly, free of charge. Owner notification letters are expected to be mailed August 13, 2026. Owners may contact Kia…",
-"dnd": false,
-"po": true,
-"by": "MFR"
-},
-{
-"id": "26V428000",
-"date": "2026-07-02",
-"units": 23,
-"component": "Fuel System, Gasoline",
-"components": [
-"Fuel System, Gasoline"
-],
-"models": [
-"2026 Crestline Coach FORD CCL166 TYPE III AMBULANCE"
-],
-"more": 0,
-"summary": "Crestline Coach Ltd. (Crestline) is recalling certain 2026 Ford CCL166 TYPE III emergency vehicles. A bolt may puncture the fuel line, causing a fuel leak.",
-"consequence": "A fuel leak increases the risk of a fire.",
-"fix": "Owners are advised to park outside and away from structures until the remedy is completed. Dealers will inspect and replace the current bolt with a shorter bolt as necessary, free of charge. Any damaged fuel line components will also be replaced, free of…",
-"dnd": false,
-"po": true,
-"by": "MFR"
 }
 ],
 "dnd10": 164,
 "po10": 81
 },
 "airbags": {
-"campaigns": 662,
-"inflator": 257,
+"campaigns": 666,
+"inflator": 259,
 "inflatorByYear": {
 "2016": 46,
 "2017": 53,
@@ -34213,10 +34483,57 @@
 "2023": 9,
 "2024": 8,
 "2025": 7,
-"2026": 6
+"2026": 8
 },
-"inflatorUnits": 52602637,
+"inflatorUnits": 53727258,
 "recent": [
+{
+"id": "26V765000",
+"date": "2026-11-19",
+"units": 810592,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2013 Acura ILX",
+"2013 Acura RDX",
+"2013 Honda ACCORD",
+"2012-2013 Honda CIVIC",
+"2012-2013 Honda CR-V"
+],
+"more": 0,
+"summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to propellant degradation occurring after long-term exposure to high absolute humidity and…",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+"fix": "Dealers will replace the front driver or passenger air bag inflator, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed December 18, 2026. Additional letters will be sent once the final remedy is available. Owners…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V748000",
+"date": "2026-11-12",
+"units": 314029,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2017 Lexus GX",
+"2011 Lexus IS",
+"2002-2010 Lexus SC",
+"2016-2017 Toyota 4RUNNER",
+"2003-2008 Toyota COROLLA",
+"2005-2007 Toyota SEQUOIA"
+],
+"more": 1,
+"summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2002-2010 Lexus SC430, 2011 IS250, 2017 GX460, 2003-2008 Toyota Corolla, 2005-2006 Tundra, 2005-2007 Sequoia, and 2016-2017 4Runner vehicles equipped with certain Takata front passenger air bag inflators installed as original equipment or as…",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+"fix": "Depending on the vehicle model, dealers will replace the front passenger air bag inflator or the air bag assembly, free of charge. Owner notification letters are expected to be mailed beginning December 28, 2026. Owners may contact Toyota's customer service…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
 {
 "id": "26V611000",
 "date": "2026-09-24",
@@ -34236,31 +34553,7 @@
 "more": 0,
 "summary": "General Motors, LLC (GM) is recalling certain 2016 Chevrolet Silverado 2500/3500, GMC Sierra 2500/3500 vehicles, and 2016-2017 Chevrolet Silverado 1500 and GMC Sierra 1500 vehicles. The left-side or right-side roof rail air bag (RRAB) inflator end cap may detach from the inflator or the inflator sidewall may rupture.",
 "consequence": "A detached end cap or inflator rupture can allow compressed gas to escape and project the end cap or fragments of the inflator into the vehicle, increasing the risk of injury.",
-"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters are expected to be mailed November 9, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "26V329000",
-"date": "2026-05-21",
-"units": 5014,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2015-2016 Cadillac ATS",
-"2015-2016 Cadillac CTS",
-"2015 Cadillac ESCALADE",
-"2015 Cadillac ESCALADE ESV",
-"2015-2016 Cadillac SRX",
-"2015 Cadillac XTS"
-],
-"more": 0,
-"summary": "General Motors, LLC (GM) is recalling certain 2015 Cadillac Escalade, Escalade ESV, XTS, 2015-2016 Cadillac ATS, CTS, and SRX vehicles. The front-driver air bag inflator may rupture during deployment.",
-"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants, resulting in serious injury or death.",
-"fix": "Dealers will replace the front-driver air bag module, free of charge. Interim letters notifying owners of the safety risk were mailed June 19, 2026. Additional letters will be mailed once the remedy is available. Owners may contact Cadillac customer service…",
+"fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters were mailed October 21, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -34285,6 +34578,30 @@
 "summary": "General Motors, LLC (GM) is recalling certain 2018 Chevrolet Silverado 1500, GMC Sierra 1500, 2019 Chevrolet Silverado 2500, Silverado 3500, GMC Sierra 2500, and Sierra 3500 vehicles. The left-side or right-side roof rail air bag (RRAB) inflator end cap may detach from the inflator or the inflator sidewall may rupture.",
 "consequence": "A detached end cap or inflator rupture can allow compressed gas to escape and project the end cap or fragments of the inflator into the vehicle, increasing the risk of injury.",
 "fix": "Dealers will replace both RRAB modules, free of charge. Owner notification letters were mailed June 24, 2026. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is N262557310.…",
+"dnd": false,
+"po": false,
+"by": "MFR"
+},
+{
+"id": "26V329000",
+"date": "2026-05-21",
+"units": 5014,
+"component": "Air Bags",
+"components": [
+"Air Bags"
+],
+"models": [
+"2015-2016 Cadillac ATS",
+"2015-2016 Cadillac CTS",
+"2015 Cadillac ESCALADE",
+"2015 Cadillac ESCALADE ESV",
+"2015-2016 Cadillac SRX",
+"2015 Cadillac XTS"
+],
+"more": 0,
+"summary": "General Motors, LLC (GM) is recalling certain 2015 Cadillac Escalade, Escalade ESV, XTS, 2015-2016 Cadillac ATS, CTS, and SRX vehicles. The front-driver air bag inflator may rupture during deployment.",
+"consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants, resulting in serious injury or death.",
+"fix": "Dealers will replace the front-driver air bag module, free of charge. Interim letters notifying owners of the safety risk were mailed June 19, 2026. Additional letters will be mailed once the remedy is available. Owners may contact Cadillac customer service…",
 "dnd": false,
 "po": false,
 "by": "MFR"
@@ -34394,45 +34711,6 @@
 "consequence": "An inflator rupture may result in sharp metal fragments striking occupants, resulting in injury.",
 "fix": "Dealers will replace one or both side curtain air bags, as necessary, free of charge. Owner notification letters were mailed December 18, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's numbers for this recall are C2C, C7C, and C8C.…",
 "dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "25V764000",
-"date": "2025-11-06",
-"units": 2099,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2014 Buick VERANO",
-"2014 Chevrolet CRUZE"
-],
-"more": 0,
-"summary": "General Motors, LLC (GM) is recalling certain 2014 Buick Verano and Chevrolet Cruze vehicles. The left and/or right-side roof-rail air bag (RRAB) inflators located on the roof rails above the headliner, may rupture at the inflator weld joint.",
-"consequence": "An inflator that ruptures may partially inflate the air bag and cause sharp metal fragments to enter or exit the vehicle, increasing the risk of an injury.",
-"fix": "Dealers will replace the left and/or right-side RRAB modules, free of charge. Owner notification letters were mailed December 5, 2025. Owners may contact Buick customer service at 1-800-521-7300 or Chevrolet customer service at 1-800-222-1020. GM's number for…",
-"dnd": false,
-"po": false,
-"by": "MFR"
-},
-{
-"id": "25V748000",
-"date": "2025-10-31",
-"units": 5361,
-"component": "Air Bags",
-"components": [
-"Air Bags"
-],
-"models": [
-"2000-2001 BMW X5"
-],
-"more": 0,
-"summary": "BMW of North America, LLC (BMW) is recalling certain 2000-2001 X5 vehicles that may be equipped with a sport steering wheel containing a Takata PSDI-4 air bag inflator. The inflator may explode during deployment due to propellant degradation occurring after long-term exposure to high absolute humidity, temperature…",
-"consequence": "An inflator explosion may result in sharp metal fragments striking the driver or other occupants, resulting in serious injury or death.",
-"fix": "Owners are advised not to drive their vehicles until the remedy is complete. Dealers will inspect and replace the driver's front air bag, as necessary, free of charge. Owner notification letters were mailed December 29, 2025. Owners may contact BMW customer…",
-"dnd": true,
 "po": false,
 "by": "MFR"
 }
@@ -34561,8 +34839,8 @@
 ]
 },
 "cameras": {
-"campaigns": 257,
-"units": 29137655,
+"campaigns": 258,
+"units": 29161847,
 "byYear": {
 "2016": 1,
 "2017": 2,
@@ -34574,7 +34852,7 @@
 "2023": 32,
 "2024": 40,
 "2025": 61,
-"2026": 35
+"2026": 36
 }
 }
 }
