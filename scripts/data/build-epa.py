@@ -25,10 +25,21 @@ def get(url, accept='*/*'):
         return r.read()
 
 zpath = os.path.join(CACHE, 'vehicles.csv.zip'); ppath = os.path.join(CACHE, 'fuelprices.json')
-if '--offline' not in sys.argv or not os.path.exists(zpath):
-    open(zpath, 'wb').write(get(CSV_URL))
-if '--offline' not in sys.argv or not os.path.exists(ppath):
-    open(ppath, 'wb').write(get(PRICE_URL, 'application/json'))
+# Source en panne (503 « Site Down for Maintenance », décembre 2026) : on garde epa.json tel quel pour ne pas bloquer
+# les rappels NHTSA ; au-delà de GARDE_JOURS sans relevé, la tâche échoue pour alerter.
+GARDE_JOURS = 45
+try:
+    if '--offline' not in sys.argv or not os.path.exists(zpath):
+        data = get(CSV_URL); zipfile.ZipFile(io.BytesIO(data)).testzip()
+        open(zpath, 'wb').write(data)
+    if '--offline' not in sys.argv or not os.path.exists(ppath):
+        data = get(PRICE_URL, 'application/json'); json.loads(data)
+        open(ppath, 'wb').write(data)
+except (OSError, zipfile.BadZipFile, ValueError) as e:
+    lu = json.load(open(OUT))['retrieved_at']
+    age = (datetime.date.today() - datetime.date.fromisoformat(lu)).days
+    print(f'::warning::fueleconomy.gov illisible ({e}) : relevé EPA du {lu} conservé ({age} jours)')
+    sys.exit(1 if age > GARDE_JOURS else 0)
 prices = {k: float(v) for k, v in json.load(open(ppath)).items()}
 
 csv.field_size_limit(10**9)

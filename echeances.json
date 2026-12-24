@@ -1,0 +1,4 @@
+[
+  {"page": "/en/mpg-by-vin/", "chiffre": "Prix des carburants et fichier EPA : fueleconomy.gov en maintenance (503) depuis le 2026-12-15, relevé du 2026-12-10 conservé ; vérifier que la tâche du lundi relit bien l'EPA (elle échoue seule au-delà de 45 jours)", "source": "fueleconomy.gov/ws/rest/fuelprices", "relireLe": "2027-01-12"},
+  {"page": "/en/vin-model-year-chart/", "chiffre": "Titre et description à l'année 2026 (T) : année-modèle 2027 = V, 49 CFR 565.15 relu le 2026-12-24", "source": "ecfr.gov, title 49 part 565", "relireLe": "2027-03-15"}
+]

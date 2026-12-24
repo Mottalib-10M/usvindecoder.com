@@ -49,6 +49,14 @@ def ncap(year, make, prefix):
             out.append(r); by.setdefault(n, []).append(r)
     return {'models': names, 'ratings': out, 'byName': by}
 
+def epa_ou_ancien(ancien, *a):
+    # fueleconomy.gov en maintenance : on garde l'exemple du dernier relevé, les rappels et notes NHTSA passent quand même.
+    try:
+        return epa(*a)
+    except Exception as e:
+        print(f'::warning::exemple EPA conservé ({e})')
+        return ancien
+
 def epa(year, make, model_prefix, drive=None):
     models = [m['value'] for m in menu(get(f'{EPA}/vehicle/menu/model?year={year}&make={q(make)}'))]
     pick = [m for m in models if m.replace('-', '').upper().startswith(model_prefix.replace('-', '').upper())]
@@ -97,14 +105,15 @@ def recalls(make, model, year):
 
 CAR = '1FTFW1CT5DFC10312'      # 2013 Ford F-150 SuperCrew, VIN d'exemple largement diffusé
 MOTO = 'JYARN23E*9A'           # motif partiel (numéro de série omis) : 2009 Yamaha YZF-R1
+prec = json.load(open(OUT))
 out = {
     'retrieved_at': datetime.date.today().isoformat(),
     'car': {'vin': CAR, 'vpic': get(f'{VPIC}/DecodeVinValuesExtended/{CAR}?format=json'), 'recalls': recalls('FORD', 'F-150', 2013),
-            'ncap': ncap(2013, 'FORD', 'F-150'), 'epa': epa(2013, 'Ford', 'F150 Pickup', '2WD')},
+            'ncap': ncap(2013, 'FORD', 'F-150'), 'epa': epa_ou_ancien(prec['car']['epa'], 2013, 'Ford', 'F150 Pickup', '2WD')},
     'moto': {'vin': MOTO, 'vpic': get(f'{VPIC}/DecodeVinValuesExtended/{q(MOTO)}?format=json'), 'recalls': recalls('YAMAHA', 'YZF-R1', 2009)},
     'recall': {'make': 'HONDA', 'model': 'CR-V', 'year': 2020, 'json': recalls('HONDA', 'CR-V', 2020)},
     'ncap': {'make': 'TOYOTA', 'model': 'RAV4', 'year': 2025, **ncap(2025, 'TOYOTA', 'RAV4')},
-    'epa': {'make': 'Toyota', 'model': 'RAV4', 'year': 2025, **epa(2025, 'Toyota', 'RAV4')},
+    'epa': {'make': 'Toyota', 'model': 'RAV4', 'year': 2025, **epa_ou_ancien(prec['epa'], 2025, 'Toyota', 'RAV4')},
 }
 def scrub(x):
     # Les réponses brutes portent des liens (photos et vidéos de crash-tests, sites des marques) que le site
